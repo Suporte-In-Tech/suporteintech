@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Header } from "@/components/ui/header-01";
 import { MinimalFooter } from "@/components/ui/minimal-footer";
-import { CONTACT_INFO, SITE_CONFIG } from "@/lib/constants";
+import { CONTACT_INFO } from "@/lib/constants";
 import { Scale, ArrowLeft, CheckCircle2, AlertCircle, FileCode, Shield } from "lucide-react";
 
 export const metadata: Metadata = {
@@ -88,7 +88,7 @@ export default function TermosDeUso() {
                   <span className="text-muted-foreground">Desenvolvimento de sites corporativos, landing pages de alta conversão, portais institucionais e SEO técnico avançado.</span>
                 </div>
                 <div className="p-3.5 rounded-xl border border-border/70 bg-card">
-                  <strong className="block text-foreground mb-1 text-sm">Engenharia de Software Sob Medida</strong>
+                  <strong className="block text-foreground mb-1 text-sm">Engenharia de Software</strong>
                   <span className="text-muted-foreground">Construção de sistemas web, APIs em Spring Boot / Node.js, painéis administrativos e integração com sistemas legados.</span>
                 </div>
                 <div className="p-3.5 rounded-xl border border-border/70 bg-card">

@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Header } from "@/components/ui/header-01";
 import { MinimalFooter } from "@/components/ui/minimal-footer";
-import { CONTACT_INFO, SITE_CONFIG } from "@/lib/constants";
-import { ShieldCheck, ArrowLeft, Mail, Phone, Lock, Eye, FileText, Server } from "lucide-react";
+import { CONTACT_INFO } from "@/lib/constants";
+import { ShieldCheck, ArrowLeft, Lock, Eye, FileText, Server } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Política de Privacidade",
@@ -143,7 +143,7 @@ export default function PoliticaDePrivacidade() {
                 <div className="p-4 rounded-xl border border-border/80 bg-card">
                   <h3 className="text-sm font-bold text-foreground mb-1">Execução Contratual</h3>
                   <p className="text-xs text-muted-foreground m-0">
-                    Art. 7º, V da LGPD. Desenvolvimento de sistemas sob medida, entrega de arquitetura de redes, suporte técnico e consultoria.
+                    Art. 7º, V da LGPD. Desenvolvimento de sistemas corporativos, entrega de arquitetura de redes, suporte técnico e consultoria.
                   </p>
                 </div>
                 <div className="p-4 rounded-xl border border-border/80 bg-card">

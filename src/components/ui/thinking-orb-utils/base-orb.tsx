@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useRef, useSyncExternalStore } from "react";
 import {
   MODE_DRAWS,
   resolvePreset,
@@ -40,59 +40,48 @@ const VARIANT_TO_MODE: Record<ThinkingOrbVariant, ThinkingOrbMode> = {
   shaping: "morph",
 };
 
+function getDocumentIsDark(): boolean {
+  if (typeof document === "undefined") return true;
+  const doc = document.documentElement;
+  if (doc.classList.contains("dark")) return true;
+  if (doc.classList.contains("light")) return false;
+  const dataTheme = doc.getAttribute("data-theme");
+  if (dataTheme === "dark") return true;
+  if (dataTheme === "light") return false;
+  return (
+    typeof window !== "undefined" &&
+    window.matchMedia("(prefers-color-scheme: dark)").matches
+  );
+}
+
+function subscribeTheme(onChange: () => void): () => void {
+  if (typeof document === "undefined") return () => {};
+  const observer = new MutationObserver(onChange);
+  observer.observe(document.documentElement, {
+    attributes: true,
+    attributeFilter: ["class", "data-theme"],
+  });
+  const mq =
+    typeof window !== "undefined"
+      ? window.matchMedia("(prefers-color-scheme: dark)")
+      : null;
+  mq?.addEventListener("change", onChange);
+  return () => {
+    observer.disconnect();
+    mq?.removeEventListener("change", onChange);
+  };
+}
+
 function useThemeDetection(surface?: ThinkingOrbSurface) {
-  const [isDark, setIsDark] = useState<boolean>(true);
+  const detectedDark = useSyncExternalStore(
+    subscribeTheme,
+    getDocumentIsDark,
+    () => true
+  );
 
-  useEffect(() => {
-    if (surface === "dark") {
-      setIsDark(true);
-      return;
-    }
-    if (surface === "light") {
-      setIsDark(false);
-      return;
-    }
-
-    const checkDark = () => {
-      if (typeof document === "undefined") return true;
-      const doc = document.documentElement;
-      if (doc.classList.contains("dark")) return true;
-      if (doc.classList.contains("light")) return false;
-      const dataTheme = doc.getAttribute("data-theme");
-      if (dataTheme === "dark") return true;
-      if (dataTheme === "light") return false;
-      return (
-        typeof window !== "undefined" &&
-        window.matchMedia("(prefers-color-scheme: dark)").matches
-      );
-    };
-
-    setIsDark(checkDark());
-
-    const observer = new MutationObserver(() => {
-      setIsDark(checkDark());
-    });
-
-    observer.observe(document.documentElement, {
-      attributes: true,
-      attributeFilter: ["class", "data-theme"],
-    });
-
-    const mq =
-      typeof window !== "undefined"
-        ? window.matchMedia("(prefers-color-scheme: dark)")
-        : null;
-
-    const handleMq = () => setIsDark(checkDark());
-    mq?.addEventListener("change", handleMq);
-
-    return () => {
-      observer.disconnect();
-      mq?.removeEventListener("change", handleMq);
-    };
-  }, [surface]);
-
-  return isDark;
+  if (surface === "dark") return true;
+  if (surface === "light") return false;
+  return detectedDark;
 }
 
 export const BaseThinkingOrb = React.forwardRef<

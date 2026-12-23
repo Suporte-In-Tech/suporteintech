@@ -54,7 +54,7 @@ function Reveal({
 const principles = [
   {
     title: "Diagnóstico antes da solução",
-    text: "Nenhum projeto começa com orçamento pronto. Primeiro entendemos sua operação, mapeamos gargalos, riscos e dependências — e só então propomos uma arquitetura. Isso evita retrabalho, compras desnecessárias e soluções que não conversam entre si.",
+    text: "Nenhum projeto começa com orçamento pronto. Primeiro entendemos sua operação, mapeamos gargalos, riscos e dependências, e só então propomos uma arquitetura. Isso evita retrabalho, compras desnecessárias e soluções que não conversam entre si.",
   },
   {
     title: "Um único responsável técnico",
@@ -62,7 +62,7 @@ const principles = [
   },
   {
     title: "Documentação como entrega",
-    text: "Cada intervenção gera registro: arquitetura de infraestrutura, inventário de ativos, credenciais sob custódia, procedimentos e histórico de chamados. O conhecimento sobre a sua infraestrutura pertence à sua empresa — não a quem a instalou.",
+    text: "Cada intervenção gera registro: arquitetura de infraestrutura, inventário de ativos, credenciais sob custódia, procedimentos e histórico de chamados. O conhecimento sobre a sua infraestrutura pertence à sua empresa, não a quem a instalou.",
   },
   {
     title: "Continuidade acima de tudo",
@@ -102,7 +102,7 @@ export function AboutSection() {
             <span className="text-yellow-500 dark:text-yellow-300">
               empresas que dependem de tecnologia, mas não têm com quem contar quando ela falha.
             </span>{" "}
-            Unimos infraestrutura, software e estratégia digital em uma só equipe — responsável da infraestrutura à
+            Unimos infraestrutura, software e estratégia digital em uma só equipe, responsável da infraestrutura à
             experiência do seu cliente.
           </p>
         </Reveal>
@@ -120,7 +120,7 @@ export function AboutSection() {
               <div className="mt-6 space-y-4 text-sm sm:text-base leading-relaxed text-muted-foreground">
                 <p>
                   Tecnologia deixou de ser um departamento de apoio: hoje ela é o que mantém vendas, atendimento e
-                  logística funcionando. Uma infraestrutura instável ou um sistema fora do ar não é um incômodo técnico — é
+                  logística funcionando. Uma infraestrutura instável ou um sistema fora do ar não é um incômodo técnico: é
                   faturamento perdido.
                 </p>
                 <p>

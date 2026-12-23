@@ -38,7 +38,7 @@ export function HeroSection() {
               <br />
               <span className="text-foreground/90">nós construímos o futuro.</span>
               <span className="sr-only">
-                {" "}— Criação de Sites Profissionais, Desenvolvimento de Software Sob Medida, Sistemas Web e Infraestrutura de TI
+                {" "}— Criação de Sites Profissionais, Desenvolvimento de Software, Sistemas Web e Infraestrutura de TI
               </span>
             </h1>
           </div>
@@ -53,7 +53,7 @@ export function HeroSection() {
               A estabilidade que sua logística corporativa exige, a arquitetura
               de infraestrutura que suporta a expansão, a experiência digital que encanta
               seus usuários e a consultoria que guia cada linha de código. Da
-              infraestrutura de TI à sua plataforma online — nós garantimos que
+              infraestrutura de TI à sua plataforma online, nós garantimos que
               nada pare.
             </p>
 

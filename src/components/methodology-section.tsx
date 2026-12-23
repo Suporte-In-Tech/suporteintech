@@ -19,7 +19,7 @@ const methodologySeoSteps = [
     step: "01",
     title: "Diagnóstico & Auditoria",
     description:
-      "Mapeamento de infraestrutura de TI, análise de gargalos operacionais e definição clara de requisitos para cloud, sistemas web, plataformas sob medida e inteligência artificial.",
+      "Mapeamento de infraestrutura de TI, análise de gargalos operacionais e definição clara de requisitos para cloud, sistemas web, plataformas digitais e inteligência artificial.",
   },
   {
     step: "02",
@@ -31,7 +31,7 @@ const methodologySeoSteps = [
     step: "03",
     title: "Desenvolvimento & Engenharia",
     description:
-      "Provisionamento de infraestrutura como código (IaC), desenvolvimento de software sob medida, criação de sites performáticos e servidores MCP conectados a IA.",
+      "Provisionamento de infraestrutura como código (IaC), desenvolvimento de software, criação de sites performáticos e servidores MCP conectados a IA.",
   },
   {
     step: "04",
@@ -49,7 +49,7 @@ const methodologySeoSteps = [
     step: "06",
     title: "Go-Live com Zero Downtime",
     description:
-      "Transição planejada e deploy automatizado para colocar sua plataforma web, software sob medida ou infraestrutura em nuvem em produção sem interromper a operação da empresa.",
+      "Transição planejada e deploy automatizado para colocar sua plataforma web, sistema corporativo ou infraestrutura em nuvem em produção sem interromper a operação da empresa.",
   },
   {
     step: "07",
