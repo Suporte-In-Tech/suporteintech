@@ -102,7 +102,7 @@ export function AboutSection() {
             <span className="text-yellow-500 dark:text-yellow-300">
               empresas que dependem de tecnologia, mas não têm com quem contar quando ela falha.
             </span>{" "}
-            Unimos infraestrutura, software e estratégia digital em uma só equipe — responsável da infraestrutura à
+            Unimos infraestrutura, software e estratégia digital em uma só equipe, responsável da infraestrutura à
             experiência do seu cliente.
           </p>
         </Reveal>

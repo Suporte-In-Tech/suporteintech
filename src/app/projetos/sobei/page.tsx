@@ -88,36 +88,36 @@ const brandIdentityRows = [
     name: "Laranja / Ouro (Congresso SOBEI & Educação)",
     bg: "#F59E0B",
     hex: "#F59E0B",
-    badgeBg: "bg-black/25 text-white border-white/15",
-    iconSrc: "/projetos/sobei-header-icon.png",
-    logoSrc: "/projetos/sobei-logo-white.png",
+    badgeBg: "bg-[#1B1464]/12 text-[#1B1464] border-[#1B1464]/25",
+    iconSrc: "/projetos/sobei-symbol-original.png",
+    logoSrc: "/projetos/sobei-logo-original-blue.png",
     border: "border-transparent",
   },
   {
     name: "Vermelho (Canal de Ética & Integridade)",
     bg: "#E53935",
     hex: "#E53935",
-    badgeBg: "bg-black/25 text-white border-white/15",
-    iconSrc: "/projetos/sobei-header-icon.png",
-    logoSrc: "/projetos/sobei-logo-white.png",
+    badgeBg: "bg-black/20 text-white border-white/20",
+    iconSrc: "/projetos/sobei-symbol-original.png",
+    logoSrc: "/projetos/sobei-logo-original-white.png",
     border: "border-transparent",
   },
   {
     name: "Azul SOBEI Oficial (Portal Institucional & Presidência)",
     bg: "#1B1464",
     hex: "#1B1464",
-    badgeBg: "bg-black/25 text-white border-white/15",
-    iconSrc: "/projetos/sobei-header-icon.png",
-    logoSrc: "/projetos/sobei-logo-white.png",
+    badgeBg: "bg-white/15 text-white border-white/20",
+    iconSrc: "/projetos/sobei-symbol-original.png",
+    logoSrc: "/projetos/sobei-logo-original-white.png",
     border: "border-transparent",
   },
   {
     name: "Lavanda (Backoffice Administrativo & Social)",
     bg: "#7C6BC4",
     hex: "#7C6BC4",
-    badgeBg: "bg-black/25 text-white border-white/15",
-    iconSrc: "/projetos/sobei-header-icon.png",
-    logoSrc: "/projetos/sobei-logo-white.png",
+    badgeBg: "bg-black/20 text-white border-white/20",
+    iconSrc: "/projetos/sobei-symbol-original.png",
+    logoSrc: "/projetos/sobei-logo-original-white.png",
     border: "border-transparent",
   },
   {
@@ -125,8 +125,8 @@ const brandIdentityRows = [
     bg: "#FFFFFF",
     hex: "#FFFFFF",
     badgeBg: "bg-neutral-100 text-[#1B1464] border-neutral-300",
-    iconSrc: "/projetos/sobei-header-icon-blue.png",
-    logoSrc: "/projetos/sobei-logo-blue.png",
+    iconSrc: "/projetos/sobei-symbol-original.png",
+    logoSrc: "/projetos/sobei-logo-original-blue.png",
     border: "border border-neutral-200/90 shadow-xs",
   },
 ];
@@ -382,9 +382,9 @@ export default function SobeiCasePage() {
                             <Image
                               src={row.iconSrc}
                               alt={`Símbolo oficial SOBEI — Variação cromática ${row.name}`}
-                              width={70}
-                              height={70}
-                              className="object-contain max-h-10 sm:max-h-14 md:max-h-16 w-auto"
+                              width={211}
+                              height={189}
+                              className="object-contain max-h-9 sm:max-h-12 md:max-h-14 w-auto"
                             />
                           </div>
                         </div>
@@ -394,13 +394,13 @@ export default function SobeiCasePage() {
                           style={{ backgroundColor: row.bg }}
                           className={`flex-1 h-16 sm:h-24 md:h-28 rounded-xl sm:rounded-2xl flex items-center justify-between px-3 sm:px-6 md:px-8 py-2 sm:py-3 shadow-sm transition-transform duration-200 hover:scale-[1.01] ${row.border}`}
                         >
-                          <div className="relative flex-1 max-w-[140px] sm:max-w-xs md:max-w-sm h-full flex items-center justify-start">
+                          <div className="relative flex-1 max-w-[165px] sm:max-w-xs md:max-w-sm h-full flex items-center justify-start">
                             <Image
                               src={row.logoSrc}
                               alt={`Logotipo SOBEI — ${row.name}`}
-                              width={320}
-                              height={85}
-                              className="object-contain max-h-9 sm:max-h-14 md:max-h-16 w-auto"
+                              width={801}
+                              height={229}
+                              className="object-contain max-h-10 sm:max-h-14 md:max-h-16 w-auto"
                             />
                           </div>
 

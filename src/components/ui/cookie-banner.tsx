@@ -39,7 +39,7 @@ export function CookieBanner() {
   return (
     <aside
       aria-label="Consentimento de Cookies e Privacidade"
-      className="fixed bottom-4 right-4 left-4 sm:left-auto sm:max-w-md z-50 animate-in fade-in slide-in-from-bottom-5 duration-500"
+      className="fixed bottom-4 left-4 right-4 sm:right-auto sm:max-w-md z-50 animate-in fade-in slide-in-from-bottom-5 duration-500"
     >
       <div className="relative rounded-2xl border border-border/80 bg-background/95 dark:bg-neutral-900/95 backdrop-blur-xl p-5 sm:p-6 shadow-2xl shadow-black/20 text-foreground">
         {/* Botão de Fechar Rápido (Assume essenciais) */}
