@@ -30,6 +30,9 @@ Construção de sites institucionais rápidos, landing pages de alta conversão,
 Criação e homologação de servidores MCP customizados e ferramentas especializadas para conectar LLMs e agentes de IA a bancos de dados legados, APIs proprietárias e sistemas internos.
 - **Padrões:** Model Context Protocol (Anthropic/Open standard), Tool Calling, Context Providers, Sandboxing e controle granular de permissões.
 
+### 4. Automações com IA — Fluxos Operacionais & Orquestração Inteligente
+Orquestração de processos empresariais com modelos de IA, webhooks e APIs integrando atendimento, WhatsApp, CRM, ERP, extração de documentos e relatórios com monitoramento e fallback determinístico.
+
 ## Contato & Atendimento
 
 - [Atendimento Comercial & Suporte via WhatsApp](https://wa.me/5511992527640): Canal direto com a liderança técnica para diagnósticos, propostas comerciais e orçamentos.
