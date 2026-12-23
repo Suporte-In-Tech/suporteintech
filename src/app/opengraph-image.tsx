@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const alt =
-  "Suporte In Tech — Criação de Sites, Desenvolvimento de Software Sob Medida & Infraestrutura de TI";
+  "Suporte In Tech — Criação de Sites, Desenvolvimento de Software & Infraestrutura de TI";
 
 export const size = {
   width: 1200,
@@ -131,8 +131,8 @@ export default async function Image() {
               fontWeight: 400,
             }}
           >
-            Criação de sites profissionais, desenvolvimento de software sob
-            medida, plataformas web de alta performance e infraestrutura corporativa em cloud.
+            Criação de sites profissionais, desenvolvimento de software,
+            plataformas web de alta performance e infraestrutura corporativa em cloud.
           </div>
         </div>
 
@@ -153,7 +153,7 @@ export default async function Image() {
           <div style={{ display: "flex", gap: "20px", alignItems: "center" }}>
             <span>Criação de Sites</span>
             <span style={{ color: "#52525B" }}>•</span>
-            <span>Software Sob Medida</span>
+            <span>Software & Sistemas</span>
             <span style={{ color: "#52525B" }}>•</span>
             <span>Cloud & MCPs</span>
             <span style={{ color: "#52525B" }}>•</span>

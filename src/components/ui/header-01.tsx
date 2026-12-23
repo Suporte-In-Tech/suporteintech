@@ -1,6 +1,5 @@
 'use client';
 import * as React from "react";
-import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Menu, X, Moon, Sun } from "lucide-react";
@@ -63,8 +62,9 @@ export function handleNavClick(href: string, e: React.MouseEvent<HTMLAnchorEleme
 const Header = () => {
   const [menuState, setMenuState] = React.useState(false);
   const [isScrolled, setIsScrolled] = React.useState(false);
-  const [isCollapsed, setIsCollapsed] = React.useState(false);
+  const [delayedCollapsed, setDelayedCollapsed] = React.useState(false);
   const timerRef = React.useRef<NodeJS.Timeout | null>(null);
+  const isCollapsed = isScrolled && delayedCollapsed;
   const [isOverFooter, setIsOverFooter] = React.useState(false);
   const headerRef = React.useRef<HTMLElement>(null);
   const headerHeightRef = React.useRef<number>(84);
@@ -142,21 +142,19 @@ const Header = () => {
   }, []);
 
   React.useEffect(() => {
-    if (isScrolled) {
-      timerRef.current = setTimeout(() => {
-        setIsCollapsed(true);
-      }, 250);
-    } else {
-      if (timerRef.current) {
-        clearTimeout(timerRef.current);
-      }
-      setIsCollapsed(false);
+    if (!isScrolled) {
+      return;
     }
+
+    timerRef.current = setTimeout(() => {
+      setDelayedCollapsed(true);
+    }, 250);
 
     return () => {
       if (timerRef.current) {
         clearTimeout(timerRef.current);
       }
+      setDelayedCollapsed(false);
     };
   }, [isScrolled]);
 
@@ -200,7 +198,7 @@ const Header = () => {
                   {/* Logo Completa - Dark Mode */}
                   <Image
                     src={logoCompletaDark}
-                    alt="Suporte In Tech — Criação de Sites, Desenvolvimento de Software Sob Medida e Infraestrutura de TI"
+                    alt="Suporte In Tech — Criação de Sites, Desenvolvimento de Software e Infraestrutura de TI"
                     priority
                     className={cn(
                       "absolute left-0 top-1/2 -translate-y-1/2 h-7 sm:h-8 w-auto max-w-none transition-all duration-[250ms] ease-[cubic-bezier(0.16,1,0.3,1)] origin-left hidden dark:block",
@@ -212,7 +210,7 @@ const Header = () => {
                   {/* Logo Completa - Light Mode */}
                   <Image
                     src={logoCompletaLight}
-                    alt="Suporte In Tech — Criação de Sites, Desenvolvimento de Software Sob Medida e Infraestrutura de TI"
+                    alt="Suporte In Tech — Criação de Sites, Desenvolvimento de Software e Infraestrutura de TI"
                     className={cn(
                       "absolute left-0 top-1/2 -translate-y-1/2 h-7 sm:h-8 w-auto max-w-none transition-all duration-[250ms] ease-[cubic-bezier(0.16,1,0.3,1)] origin-left dark:hidden",
                       isCollapsed
@@ -337,12 +335,15 @@ export function Menus() {
   );
 }
 
+const emptySubscribe = () => () => {};
+
 export function ModeToggle() {
   const { theme, setTheme } = useTheme();
-  const [mounted, setMounted] = useState(false);
-  useEffect(() => {
-    setMounted(true);
-  }, []);
+  const mounted = React.useSyncExternalStore(
+    emptySubscribe,
+    () => true,
+    () => false
+  );
   if (!mounted) {
     return <div className="size-9" aria-hidden="true" />;
   }

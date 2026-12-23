@@ -84,12 +84,12 @@ export function MinimalFooter() {
             <Link href="/" aria-label="SuporteInTech Home" className="w-max opacity-90 hover:opacity-100 transition-opacity">
               <Image
                 src={logoSimplificadaDark}
-                alt="Suporte In Tech — Criação de Sites, Desenvolvimento de Software Sob Medida e Infraestrutura de TI"
+                alt="Suporte In Tech — Criação de Sites, Desenvolvimento de Software e Infraestrutura de TI"
                 className="h-14 sm:h-16 md:h-20 w-auto object-contain"
               />
             </Link>
             <p className="text-neutral-300 font-mono text-sm text-balance leading-relaxed">
-              SuporteInTech — Criação de sites profissionais, desenvolvimento de software sob medida, estruturação de infraestrutura e suporte de TI corporativo.
+              SuporteInTech — Criação de sites profissionais, desenvolvimento de software, estruturação de infraestrutura e suporte de TI corporativo.
             </p>
             <div className="flex gap-2">
               {socialLinks.map((item, i) => (

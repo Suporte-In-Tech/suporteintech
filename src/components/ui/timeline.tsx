@@ -25,7 +25,7 @@ export const defaultJourneySteps: JourneyItem[] = [
     year: "01",
     month: "Diagnóstico & Auditoria",
     content:
-      "Mapeamento de infraestrutura de TI, análise de gargalos operacionais e definição clara de requisitos para cloud, sistemas web, plataformas sob medida e inteligência artificial.",
+      "Mapeamento de infraestrutura de TI, análise de gargalos operacionais e definição clara de requisitos para cloud, sistemas web, plataformas digitais e inteligência artificial.",
     order: 1,
   },
   {
@@ -41,7 +41,7 @@ export const defaultJourneySteps: JourneyItem[] = [
     year: "03",
     month: "Desenvolvimento & Engenharia",
     content:
-      "Provisionamento de infraestrutura como código (IaC), desenvolvimento de software sob medida, criação de sites performáticos e servidores MCP conectados a IA.",
+      "Provisionamento de infraestrutura como código (IaC), desenvolvimento de software, criação de sites performáticos e servidores MCP conectados a IA.",
     order: 3,
   },
   {

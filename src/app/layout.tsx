@@ -4,8 +4,7 @@ import { ThemeProvider } from "@/components/theme-provider";
 import { CookieBanner } from "@/components/ui/cookie-banner";
 import { RootJsonLd } from "@/components/seo/json-ld";
 import { SEO_KEYWORDS, SITE_CONFIG } from "@/lib/constants";
-import { Analytics } from "@vercel/analytics/next";
-import { SpeedInsights } from "@vercel/speed-insights/next";
+import { AnalyticsWithConsent } from "@/components/analytics-with-consent";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -98,10 +97,6 @@ export default function RootLayout({
       className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}
       suppressHydrationWarning
     >
-      <head>
-        <link rel="preconnect" href="https://images.unsplash.com" crossOrigin="anonymous" />
-        <link rel="dns-prefetch" href="https://images.unsplash.com" />
-      </head>
       <body className="min-h-full flex flex-col relative" suppressHydrationWarning>
         <RootJsonLd />
         <ThemeProvider
@@ -113,12 +108,7 @@ export default function RootLayout({
           {children}
           <CookieBanner />
         </ThemeProvider>
-        {process.env.VERCEL ? (
-          <>
-            <Analytics />
-            <SpeedInsights />
-          </>
-        ) : null}
+        <AnalyticsWithConsent enabled={Boolean(process.env.VERCEL)} />
       </body>
     </html>
   );

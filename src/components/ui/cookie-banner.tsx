@@ -5,7 +5,8 @@ import Link from "next/link";
 import { Cookie, ShieldCheck, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
-const STORAGE_KEY = "sit_cookie_consent";
+export const COOKIE_CONSENT_STORAGE_KEY = "sit_cookie_consent";
+export const COOKIE_CONSENT_EVENT = "sit-cookie-consent-change";
 
 export function CookieBanner() {
   const [isVisible, setIsVisible] = React.useState(false);
@@ -13,7 +14,7 @@ export function CookieBanner() {
   React.useEffect(() => {
     // Verificar consentimento prévio salvo no localStorage
     try {
-      const consent = localStorage.getItem(STORAGE_KEY);
+      const consent = localStorage.getItem(COOKIE_CONSENT_STORAGE_KEY);
       if (!consent) {
         const timer = setTimeout(() => {
           setIsVisible(true);
@@ -27,7 +28,13 @@ export function CookieBanner() {
 
   const handleConsent = (level: "all" | "essential") => {
     try {
-      localStorage.setItem(STORAGE_KEY, JSON.stringify({ level, date: new Date().toISOString() }));
+      localStorage.setItem(
+        COOKIE_CONSENT_STORAGE_KEY,
+        JSON.stringify({ level, date: new Date().toISOString() })
+      );
+      window.dispatchEvent(
+        new CustomEvent(COOKIE_CONSENT_EVENT, { detail: { level } })
+      );
     } catch {
       // Ignore
     }

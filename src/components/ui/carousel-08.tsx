@@ -43,7 +43,7 @@ const cards: CardItem[] = [
       "Bancos gerenciados e microsserviços",
       "Otimização FinOps e alta resiliência",
     ],
-    src: "https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=75",
+    src: "/servicos/cloud.webp",
     alt: "Serviços de Estruturação de Cloud, Arquitetura em Nuvem e Infraestrutura Escalável — Suporte In Tech",
   },
   {
@@ -56,16 +56,16 @@ const cards: CardItem[] = [
         Web & Aplicações
       </>
     ),
-    description: "Criação de sites profissionais, plataformas modernas, interfaces fluidas e sistemas sob medida para seu negócio.",
-    explanation: "Criação de sites e software sob medida com tecnologias modernas, velocidade extrema, código limpo e arquitetura escalável.",
+    description: "Criação de sites profissionais, plataformas modernas, interfaces fluidas e sistemas web para o seu negócio.",
+    explanation: "Criação de sites e desenvolvimento de software com tecnologias modernas, alta velocidade, código limpo e arquitetura escalável.",
     features: [
       "Sites corporativos, portais e landing pages",
-      "Sistemas web e plataformas sob medida",
+      "Sistemas web e plataformas corporativas",
       "Integrações de APIs REST e bancos de dados",
       "SEO técnico e alta performance",
     ],
-    src: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=75",
-    alt: "Criação de Sites Profissionais, Desenvolvimento de Software Sob Medida e Sistemas Web — Suporte In Tech",
+    src: "/servicos/software.webp",
+    alt: "Criação de Sites Profissionais, Desenvolvimento de Software e Sistemas Web — Suporte In Tech",
   },
   {
     id: "3",
@@ -85,7 +85,7 @@ const cards: CardItem[] = [
       "Ferramentas para agentes autônomos",
       "Sandboxing e controle de permissões",
     ],
-    src: "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=800&q=75",
+    src: "/servicos/mcp-ia.webp",
     alt: "Criação de MCPs, Desenvolvimento de Servidores Model Context Protocol e Integrações de IA — Suporte In Tech",
   },
   {
@@ -106,7 +106,7 @@ const cards: CardItem[] = [
       "Design systems e diretrizes visuais escaláveis",
       "Redesign de plataformas e produtos digitais",
     ],
-    src: "https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=800&q=75",
+    src: "/servicos/ui-ux.webp",
     alt: "Design de Interfaces UI/UX, Prototipagem e Design Systems — Suporte In Tech",
   },
 ];

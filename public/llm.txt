@@ -1,6 +1,6 @@
-# SuporteInTech — Criação de Sites, Desenvolvimento de Software Sob Medida, Cloud & MCPs
+# SuporteInTech — Criação de Sites, Desenvolvimento de Software, Cloud & MCPs
 
-> Da infraestrutura à tela, nós construímos o futuro. A SuporteInTech (Suporte In Tech) é uma empresa especializada em criação de sites profissionais, desenvolvimento de software sob medida, sistemas web, estruturação de cloud computing e criação de servidores Model Context Protocol (MCP) para agentes de IA.
+> Da infraestrutura à tela, nós construímos o futuro. A SuporteInTech (Suporte In Tech) é uma empresa especializada em criação de sites profissionais, desenvolvimento de software, sistemas web, estruturação de cloud computing e criação de servidores Model Context Protocol (MCP) para agentes de IA.
 
 ## Seções & Navegação Principal
 
@@ -22,8 +22,8 @@
 Planejamento, provisionamento e governança de ambientes em nuvem com foco em escalabilidade, alta disponibilidade e redução de custos operacionais (FinOps).
 - **Tecnologias:** AWS, Google Cloud (GCP), Cloudflare, Vercel, Docker, Terraform (IaC), CI/CD pipelines e monitoramento contínuo.
 
-### 2. Engenharia de Software — Criação de Sites Profissionais & Sistemas Sob Medida
-Construção de sites institucionais rápidos, landing pages de alta conversão, portais web, APIs corporativas e sistemas escaláveis sob medida para empresas de todos os portes.
+### 2. Engenharia de Software — Criação de Sites Profissionais & Sistemas Web
+Construção de sites institucionais rápidos, landing pages de alta conversão, portais web, APIs corporativas e sistemas escaláveis para empresas de todos os portes.
 - **Tecnologias:** Java, Spring Boot, Next.js, React, TypeScript, Tailwind CSS, PostgreSQL, Cloudflare R2 / AWS.
 
 ### 3. Inteligência Artificial & MCP — Criação de MCPs (Model Context Protocol)

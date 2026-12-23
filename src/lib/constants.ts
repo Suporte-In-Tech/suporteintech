@@ -6,9 +6,9 @@ export const SITE_CONFIG = {
   title:
     "Suporte In Tech | Criação de Sites, Desenvolvimento de Software, Cloud & MCPs",
   description:
-    "Empresa especializada em criação de sites profissionais, desenvolvimento de software sob medida, estruturação de cloud (AWS, GCP, Cloudflare), criação de MCPs para IA, design UI/UX e infraestrutura corporativa em São Paulo e todo o Brasil.",
+    "Empresa especializada em criação de sites profissionais, desenvolvimento de software, estruturação de cloud (AWS, GCP, Cloudflare), criação de MCPs para IA, design UI/UX e infraestrutura corporativa em São Paulo e todo o Brasil.",
   shortDescription:
-    "Criação de sites, desenvolvimento de software sob medida, estruturação de cloud e criação de MCPs para IA.",
+    "Criação de sites, desenvolvimento de software, estruturação de cloud e criação de MCPs para IA.",
   slogan: "Da infraestrutura à tela, nós construímos o futuro.",
   location: {
     city: "São Paulo",
@@ -31,12 +31,11 @@ export const SEO_KEYWORDS = [
   "site institucional profissional",
   // Desenvolvimento de Software & Sistemas
   "desenvolvimento de software",
-  "desenvolvimento de software sob medida",
   "empresa de desenvolvimento de software",
   "fábrica de software",
   "desenvolvimento de sistemas",
   "desenvolvimento de sistemas web",
-  "sistemas sob medida",
+  "sistemas corporativos",
   "aplicações web escaláveis",
   "desenvolvimento fullstack",
   "integração de APIs",

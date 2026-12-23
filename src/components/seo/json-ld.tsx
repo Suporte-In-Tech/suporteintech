@@ -68,7 +68,7 @@ export function RootJsonLd() {
         ],
         knowsAbout: [
           "Criação de Sites Profissionais",
-          "Desenvolvimento de Software Sob Medida",
+          "Desenvolvimento de Software",
           "Desenvolvimento de Sistemas Web",
           "Serviços de Estruturação de Cloud",
           "Arquitetura Cloud Computing (AWS, GCP, Cloudflare, Vercel)",
@@ -103,7 +103,7 @@ export function RootJsonLd() {
               "@type": "Offer",
               itemOffered: {
                 "@type": "Service",
-                name: "Desenvolvimento de Software Sob Medida & Sistemas Web",
+                name: "Desenvolvimento de Software & Sistemas Web",
                 serviceType: "Engenharia de Software",
                 description:
                   "Construção de sistemas corporativos, plataformas SaaS, painéis administrativos (Backoffice), integrações de APIs REST e bancos de dados escaláveis em Java, Spring Boot, Node.js, Next.js e React.",
@@ -190,7 +190,7 @@ export function RootJsonLd() {
           },
           {
             "@type": "Question",
-            name: "Como funciona o desenvolvimento de software sob medida na Suporte In Tech?",
+            name: "Como funciona o desenvolvimento de software na Suporte In Tech?",
             acceptedAnswer: {
               "@type": "Answer",
               text: "Atuamos em todas as etapas da engenharia de software: diagnóstico de processos, arquitetura de APIs REST e bancos de dados (Java, Spring Boot, Node.js, PostgreSQL), desenvolvimento fullstack de sistemas web e painéis administrativos, adequação à LGPD, testes de qualidade (QA) e implantação com zero downtime.",

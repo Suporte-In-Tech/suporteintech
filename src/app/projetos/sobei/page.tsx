@@ -15,14 +15,14 @@ import {
 const pageTitle =
   "Projeto: Criação de Site, Ecossistema Digital & Software SOBEI";
 const pageDescription =
-  "Desenvolvimento completo de software sob medida e criação de portais web para a SOBEI: API central em Java Spring Boot, 4 sites/plataformas em Next.js (Institucional, Canal de Ética LGPD, Congresso e Backoffice) e Design System autoral.";
+  "Desenvolvimento completo de software e criação de portais web para a SOBEI: API central em Java Spring Boot, 4 sites/plataformas em Next.js (Institucional, Canal de Ética LGPD, Congresso e Backoffice) e Design System autoral.";
 
 export const metadata: Metadata = {
   title: pageTitle,
   description: pageDescription,
   keywords: [
     "criação de site institucional",
-    "desenvolvimento de software sob medida",
+    "desenvolvimento de software",
     "desenvolvimento de sistemas web",
     "projeto software",
     "portal web Next.js",
@@ -139,7 +139,7 @@ export default function SobeiCasePage() {
         description={pageDescription}
         slug="/projetos/sobei"
         image="/projetos/sobei-cover.webp"
-        serviceType="Desenvolvimento de Software Sob Medida, Criação de Sites e Design System"
+        serviceType="Desenvolvimento de Software, Criação de Sites e Design System"
         keywords={[
           "criação de site",
           "desenvolvimento de software",
@@ -456,7 +456,7 @@ export default function SobeiCasePage() {
                   Iniciar um Projeto
                 </span>
                 <h2 className="text-2xl sm:text-3xl font-bold tracking-tight text-foreground mb-2">
-                  Sua instituição precisa de uma plataforma sob medida?
+                  Sua instituição precisa de uma plataforma própria?
                 </h2>
                 <p className="text-xs sm:text-sm text-muted-foreground leading-relaxed">
                   Da modelagem de APIs robustas ao desenvolvimento de portais web de alta performance com design autoral. Converse diretamente com a equipe técnica da Suporte In Tech.
