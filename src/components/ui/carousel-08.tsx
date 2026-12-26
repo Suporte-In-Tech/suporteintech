@@ -90,24 +90,24 @@ const cards: CardItem[] = [
   },
   {
     id: "4",
-    category: "UI/UX & PRODUTO DIGITAL",
+    category: "AUTOMAÇÃO & OPERAÇÕES",
     title: (
       <>
-        Design de Interfaces
+        Automações
         <br />
-        & Experiência
+        com IA
       </>
     ),
-    description: "Identidade visual sofisticada, prototipagem avançada e jornadas fluidas focadas em conversão.",
-    explanation: "Concepção de interfaces de alto padrão e usabilidade intuitiva para fortalecer a autoridade da sua marca e maximizar conversões.",
+    description: "Fluxos inteligentes que eliminam tarefas repetitivas e integram atendimento, CRM, financeiro e backoffice.",
+    explanation: "Orquestração de processos empresariais com modelos de IA, webhooks e APIs para reduzir trabalho manual, acelerar respostas e operar 24/7 com previsibilidade.",
     features: [
-      "Design de interfaces web e mobile (UI/UX)",
-      "Prototipagem interativa e fluxos de navegação",
-      "Design systems e diretrizes visuais escaláveis",
-      "Redesign de plataformas e produtos digitais",
+      "Triagem e atendimento automatizado com IA",
+      "Integração entre WhatsApp, CRM, ERP e planilhas",
+      "Pipelines de documentos, extração e relatórios",
+      "Monitoramento, logs e fallback determinístico",
     ],
-    src: "/servicos/ui-ux.webp",
-    alt: "Design de Interfaces UI/UX, Prototipagem e Design Systems — Suporte In Tech",
+    src: "/servicos/automacoes-ia.webp",
+    alt: "Automações com IA, Orquestração de Fluxos e Integrações Corporativas — Suporte In Tech",
   },
 ];
 
@@ -207,14 +207,14 @@ export function AppleCardCarousel() {
             }}
             className="w-full"
           >
-            <CarouselContent className="ml-0 sm:-ml-6 px-0 sm:px-8 lg:px-12 py-4">
+            <CarouselContent className="ml-0 sm:-ml-6 pl-0 sm:pl-8 lg:pl-12 pr-0 py-4">
               {cards.map((card) => {
                 const isFlipped = !!flippedCards[card.id];
 
                 return (
                   <CarouselItem
                     key={card.id}
-                    className="basis-full sm:basis-auto flex justify-center sm:block pl-0 sm:pl-6"
+                    className="basis-full sm:basis-auto flex justify-center sm:block pl-0 sm:pl-6 sm:last:pr-8 lg:last:pr-12"
                   >
                     <div
                       onPointerDown={handlePointerDown}

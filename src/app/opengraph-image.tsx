@@ -157,7 +157,7 @@ export default async function Image() {
             <span style={{ color: "#52525B" }}>•</span>
             <span>Cloud & MCPs</span>
             <span style={{ color: "#52525B" }}>•</span>
-            <span>Design UI/UX</span>
+            <span>Automações com IA</span>
           </div>
           <div style={{ color: "#FAFAFA", fontWeight: 700 }}>
             (11) 99252-7640

@@ -100,8 +100,8 @@ export default function TermosDeUso() {
                   <span className="text-muted-foreground">Construção de servidores MCP customizados e ferramentas especializadas para conectar LLMs e agentes de IA a ecossistemas corporativos.</span>
                 </div>
                 <div className="p-3.5 rounded-xl border border-border/70 bg-card">
-                  <strong className="block text-foreground mb-1 text-sm">UI/UX Design & Consultoria de TI</strong>
-                  <span className="text-muted-foreground">Prototipagem de interfaces, design systems escaláveis, auditoria de código e consultoria estratégica de governança.</span>
+                  <strong className="block text-foreground mb-1 text-sm">Automações com IA & Consultoria de TI</strong>
+                  <span className="text-muted-foreground">Orquestração de fluxos automatizados com IA, integrações entre CRM/ERP/WhatsApp, processamento de documentos e governança técnica.</span>
                 </div>
               </div>
             </section>
