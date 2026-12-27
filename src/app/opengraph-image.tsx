@@ -1,4 +1,6 @@
 import { ImageResponse } from "next/og";
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
 
 export const alt =
   "Suporte In Tech — Criação de Sites, Desenvolvimento de Software, Cloud, MCPs & Automações com IA";
@@ -10,27 +12,11 @@ export const size = {
 
 export const contentType = "image/png";
 
-// Official B2 SIT 37-dot connected mark coordinates (1080x1080 lattice scaled to 112x52 viewBox)
-const B2_DOTS: Array<[number, number, boolean?]> = [
-  [218, 402], [264, 402], [310, 402], [356, 402],
-  [172, 448], [172, 494],
-  [218, 540], [264, 540], [310, 540],
-  [356, 586], [356, 632],
-  [172, 632],
-  [218, 678], [264, 678], [310, 678],
-  [494, 402], [540, 402], [586, 402],
-  [540, 448], [540, 494], [540, 540], [540, 586], [540, 632],
-  [494, 678], [540, 678], [586, 678],
-  [724, 402], [770, 402], [816, 402], [862, 402],
-  [908, 402, true],
-  [816, 448], [816, 494], [816, 540], [816, 586], [816, 632], [816, 678],
-];
-
-const B2_LINKS: Array<[number, number, number, number]> = [
-  [218, 402, 356, 402], [172, 448, 172, 494], [218, 540, 310, 540], [356, 586, 356, 632], [218, 678, 310, 678],
-  [494, 402, 586, 402], [540, 402, 540, 678], [494, 678, 586, 678],
-  [724, 402, 908, 402], [816, 402, 816, 678],
-];
+const logoData = await readFile(
+  join(process.cwd(), "public/logo-completa-dark.png"),
+  "base64"
+);
+const logoSrc = `data:image/png;base64,${logoData}`;
 
 export default async function Image() {
   return new ImageResponse(
@@ -50,7 +36,7 @@ export default async function Image() {
           fontFamily: "sans-serif",
         }}
       >
-        {/* Top Row: Official B2 Brand Mark */}
+        {/* Top Row: Official B2 Inline Wordmark */}
         <div
           style={{
             display: "flex",
@@ -63,43 +49,15 @@ export default async function Image() {
             style={{
               display: "flex",
               alignItems: "center",
-              gap: "20px",
             }}
           >
-            <svg width="106" height="44" viewBox="148 378 784 324" fill="none">
-              {B2_LINKS.map(([x1, y1, x2, y2], idx) => (
-                <line
-                  key={`l-${idx}`}
-                  x1={x1}
-                  y1={y1}
-                  x2={x2}
-                  y2={y2}
-                  stroke="#71717A"
-                  strokeWidth="8"
-                  strokeLinecap="round"
-                />
-              ))}
-              {B2_DOTS.map(([cx, cy, isYellow], idx) => (
-                <circle
-                  key={`d-${idx}`}
-                  cx={cx}
-                  cy={cy}
-                  r="19.5"
-                  fill={isYellow ? "#FFE02A" : "#FFFFFF"}
-                />
-              ))}
-            </svg>
-            <div style={{ width: "2px", height: "32px", backgroundColor: "#3F3F46" }} />
-            <span
-              style={{
-                fontSize: "26px",
-                fontWeight: 700,
-                letterSpacing: "0.02em",
-                color: "#FAFAFA",
-              }}
-            >
-              SUPORTE IN TECH
-            </span>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
+            <img
+              src={logoSrc}
+              width={260}
+              height={60}
+              alt="Suporte In Tech"
+            />
           </div>
 
           <div

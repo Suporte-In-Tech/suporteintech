@@ -16,8 +16,8 @@ export function RootJsonLd() {
         logo: {
           "@type": "ImageObject",
           url: `${baseUrl}/logo-completa-dark.png`,
-          width: 1172,
-          height: 286,
+          width: 1360,
+          height: 312,
         },
         image: `${baseUrl}/logo-completa-dark.png`,
         description: SITE_CONFIG.description,
