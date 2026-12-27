@@ -79,9 +79,12 @@ export const metadata: Metadata = {
     },
   },
   icons: {
-    icon: "/Favicon.jpg",
-    shortcut: "/Favicon.jpg",
-    apple: "/Favicon.jpg",
+    icon: [
+      { url: "/icon.svg", type: "image/svg+xml" },
+      { url: "/icon-512.png", sizes: "512x512", type: "image/png" },
+    ],
+    shortcut: "/favicon.ico",
+    apple: "/icon-512.png",
   },
 };
 

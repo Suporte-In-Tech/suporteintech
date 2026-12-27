@@ -14,13 +14,18 @@ export default function manifest(): MetadataRoute.Manifest {
     categories: ["business", "technology", "developer", "productivity"],
     icons: [
       {
-        src: "/Favicon.jpg",
+        src: "/icon.svg",
         sizes: "any",
-        type: "image/jpeg",
+        type: "image/svg+xml",
+      },
+      {
+        src: "/icon-512.png",
+        sizes: "512x512",
+        type: "image/png",
       },
       {
         src: "/logo-simplificada-dark.png",
-        sizes: "264x143",
+        sizes: "528x286",
         type: "image/png",
       },
     ],
