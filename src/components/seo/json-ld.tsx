@@ -16,13 +16,12 @@ export function RootJsonLd() {
         logo: {
           "@type": "ImageObject",
           url: `${baseUrl}/logo-completa-dark.png`,
-          width: 586,
-          height: 143,
+          width: 1172,
+          height: 286,
         },
         image: `${baseUrl}/logo-completa-dark.png`,
         description: SITE_CONFIG.description,
         slogan: SITE_CONFIG.slogan,
-        telephone: CONTACT_INFO.phoneInternational,
         email: CONTACT_INFO.email,
         sameAs: [
           CONTACT_INFO.instagramUrl,
@@ -51,17 +50,17 @@ export function RootJsonLd() {
         contactPoint: [
           {
             "@type": "ContactPoint",
-            telephone: CONTACT_INFO.phoneInternational,
             contactType: "customer service",
             email: CONTACT_INFO.email,
+            url: baseUrl,
             availableLanguage: ["Portuguese"],
             areaServed: "BR",
           },
           {
             "@type": "ContactPoint",
-            telephone: CONTACT_INFO.phoneInternational,
             contactType: "sales",
             email: CONTACT_INFO.email,
+            url: baseUrl,
             availableLanguage: ["Portuguese"],
             areaServed: "BR",
           },
@@ -209,7 +208,7 @@ export function RootJsonLd() {
             name: "Como solicitar um orçamento para criação de site, software, estruturação de cloud ou MCPs?",
             acceptedAnswer: {
               "@type": "Answer",
-              text: "Você pode entrar em contato diretamente com nossa equipe técnica pelo WhatsApp comercial (11) 99252-7640 para agendar um diagnóstico técnico do seu projeto de software, criação de site, arquitetura de cloud ou integração de IA via MCP.",
+              text: "Você pode solicitar atendimento comercial diretamente pelo site suporteintech.com.br para agendar um diagnóstico técnico do seu projeto de software, criação de site, arquitetura de cloud, automação ou integração de IA via MCP.",
             },
           },
         ],

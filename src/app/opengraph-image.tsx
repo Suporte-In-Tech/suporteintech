@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 
 export const alt =
-  "Suporte In Tech — Criação de Sites, Desenvolvimento de Software & Infraestrutura de TI";
+  "Suporte In Tech — Criação de Sites, Desenvolvimento de Software, Cloud, MCPs & Automações com IA";
 
 export const size = {
   width: 1200,
@@ -9,6 +9,28 @@ export const size = {
 };
 
 export const contentType = "image/png";
+
+// Official B2 SIT 37-dot connected mark coordinates (1080x1080 lattice scaled to 112x52 viewBox)
+const B2_DOTS: Array<[number, number, boolean?]> = [
+  [218, 402], [264, 402], [310, 402], [356, 402],
+  [172, 448], [172, 494],
+  [218, 540], [264, 540], [310, 540],
+  [356, 586], [356, 632],
+  [172, 632],
+  [218, 678], [264, 678], [310, 678],
+  [494, 402], [540, 402], [586, 402],
+  [540, 448], [540, 494], [540, 540], [540, 586], [540, 632],
+  [494, 678], [540, 678], [586, 678],
+  [724, 402], [770, 402], [816, 402], [862, 402],
+  [908, 402, true],
+  [816, 448], [816, 494], [816, 540], [816, 586], [816, 632], [816, 678],
+];
+
+const B2_LINKS: Array<[number, number, number, number]> = [
+  [218, 402, 356, 402], [172, 448, 172, 494], [218, 540, 310, 540], [356, 586, 356, 632], [218, 678, 310, 678],
+  [494, 402, 586, 402], [540, 402, 540, 678], [494, 678, 586, 678],
+  [724, 402, 908, 402], [816, 402, 816, 678],
+];
 
 export default async function Image() {
   return new ImageResponse(
@@ -22,13 +44,13 @@ export default async function Image() {
           justifyContent: "space-between",
           backgroundColor: "#09090B",
           backgroundImage:
-            "radial-gradient(circle at 80% 35%, rgba(250, 250, 250, 0.09) 0%, rgba(9, 9, 11, 0) 60%)",
+            "radial-gradient(circle at 80% 35%, rgba(250, 250, 250, 0.08) 0%, rgba(9, 9, 11, 0) 60%)",
           padding: "64px 76px",
           color: "#FAFAFA",
           fontFamily: "sans-serif",
         }}
       >
-        {/* Top Row: Brand & Tag */}
+        {/* Top Row: Official B2 Brand Mark */}
         <div
           style={{
             display: "flex",
@@ -41,34 +63,42 @@ export default async function Image() {
             style={{
               display: "flex",
               alignItems: "center",
-              gap: "16px",
+              gap: "20px",
             }}
           >
-            <div
-              style={{
-                display: "flex",
-                alignItems: "center",
-                justifyContent: "center",
-                padding: "8px 18px",
-                borderRadius: "10px",
-                backgroundColor: "#FAFAFA",
-                color: "#09090B",
-                fontSize: "24px",
-                fontWeight: 800,
-                letterSpacing: "-0.04em",
-              }}
-            >
-              SIT
-            </div>
+            <svg width="106" height="44" viewBox="148 378 784 324" fill="none">
+              {B2_LINKS.map(([x1, y1, x2, y2], idx) => (
+                <line
+                  key={`l-${idx}`}
+                  x1={x1}
+                  y1={y1}
+                  x2={x2}
+                  y2={y2}
+                  stroke="#71717A"
+                  strokeWidth="8"
+                  strokeLinecap="round"
+                />
+              ))}
+              {B2_DOTS.map(([cx, cy, isYellow], idx) => (
+                <circle
+                  key={`d-${idx}`}
+                  cx={cx}
+                  cy={cy}
+                  r="19.5"
+                  fill={isYellow ? "#FFE02A" : "#FFFFFF"}
+                />
+              ))}
+            </svg>
+            <div style={{ width: "2px", height: "32px", backgroundColor: "#3F3F46" }} />
             <span
               style={{
-                fontSize: "28px",
+                fontSize: "26px",
                 fontWeight: 700,
-                letterSpacing: "-0.03em",
+                letterSpacing: "0.02em",
                 color: "#FAFAFA",
               }}
             >
-              Suporte In Tech
+              SUPORTE IN TECH
             </span>
           </div>
 
@@ -76,18 +106,14 @@ export default async function Image() {
             style={{
               display: "flex",
               alignItems: "center",
-              padding: "8px 18px",
-              borderRadius: "9999px",
-              border: "1px solid #27272A",
-              backgroundColor: "#18181B",
               color: "#A1A1AA",
               fontSize: "16px",
               fontWeight: 600,
-              letterSpacing: "0.06em",
+              letterSpacing: "0.08em",
               textTransform: "uppercase",
             }}
           >
-            Engenharia de Software & TI
+            ENGENHARIA B2B
           </div>
         </div>
 
@@ -102,10 +128,10 @@ export default async function Image() {
         >
           <div
             style={{
-              width: "64px",
+              width: "56px",
               height: "5px",
               borderRadius: "999px",
-              backgroundColor: "#FAFAFA",
+              backgroundColor: "#FFE02A",
             }}
           />
           <div
@@ -131,12 +157,12 @@ export default async function Image() {
               fontWeight: 400,
             }}
           >
-            Criação de sites profissionais, desenvolvimento de software,
-            plataformas web de alta performance e infraestrutura corporativa em cloud.
+            Cloud computing, desenvolvimento de software e web, criação de MCPs
+            e automações com IA sob uma única engenharia.
           </div>
         </div>
 
-        {/* Bottom Row: 4 Pillars */}
+        {/* Bottom Row: 4 Pillars & Official Domain (no exposed phone number) */}
         <div
           style={{
             display: "flex",
@@ -151,16 +177,16 @@ export default async function Image() {
           }}
         >
           <div style={{ display: "flex", gap: "20px", alignItems: "center" }}>
-            <span>Criação de Sites</span>
+            <span>Cloud Computing</span>
             <span style={{ color: "#52525B" }}>•</span>
-            <span>Software & Sistemas</span>
+            <span>Software & Web</span>
             <span style={{ color: "#52525B" }}>•</span>
-            <span>Cloud & MCPs</span>
+            <span>MCPs & Agentes IA</span>
             <span style={{ color: "#52525B" }}>•</span>
             <span>Automações com IA</span>
           </div>
-          <div style={{ color: "#FAFAFA", fontWeight: 700 }}>
-            (11) 99252-7640
+          <div style={{ color: "#FFE02A", fontWeight: 700, fontSize: "18px" }}>
+            suporteintech.com.br
           </div>
         </div>
       </div>
