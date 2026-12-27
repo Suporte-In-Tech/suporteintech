@@ -6,77 +6,15 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { motion, AnimatePresence } from "motion/react";
 import { ArrowRight } from "lucide-react";
 import { cn } from "@/lib/utils";
+import { METHODOLOGY_STEPS, type JourneyItem } from "@/lib/methodology-steps";
 
 if (typeof window !== "undefined") {
   gsap.registerPlugin(ScrollTrigger);
 }
 
-export interface JourneyItem {
-  id: string;
-  year: string;
-  month: string;
-  content: string;
-  order?: number;
-}
+export type { JourneyItem };
 
-export const defaultJourneySteps: JourneyItem[] = [
-  {
-    id: "etapa-01",
-    year: "01",
-    month: "Diagnóstico & Auditoria",
-    content:
-      "Mapeamento de infraestrutura de TI, análise de gargalos operacionais e definição clara de requisitos para cloud, sistemas web, plataformas digitais e inteligência artificial.",
-    order: 1,
-  },
-  {
-    id: "etapa-02",
-    year: "02",
-    month: "Arquitetura & Estratégia",
-    content:
-      "Desenho da arquitetura em nuvem escalável, esteiras de automação CI/CD, especificação de microsserviços, modelagem de banco de dados e APIs REST.",
-    order: 2,
-  },
-  {
-    id: "etapa-03",
-    year: "03",
-    month: "Desenvolvimento & Engenharia",
-    content:
-      "Provisionamento de infraestrutura como código (IaC), desenvolvimento de software, criação de sites performáticos e servidores MCP conectados a IA.",
-    order: 3,
-  },
-  {
-    id: "etapa-04",
-    year: "04",
-    month: "Design & Experiência (UI/UX)",
-    content:
-      "Prototipagem interativa de alta fidelidade no Figma, aplicação de Design System consistente, testes de usabilidade e interfaces modernas focadas em alta conversão.",
-    order: 4,
-  },
-  {
-    id: "etapa-05",
-    year: "05",
-    month: "Homologação & Testes QA",
-    content:
-      "Testes automatizados, simulação de estresse de carga, auditoria de segurança em nuvem, validação de latência e conformidade com a LGPD.",
-    order: 5,
-  },
-  {
-    id: "etapa-06",
-    year: "06",
-    month: "Go-Live com Zero Downtime",
-    content:
-      "Deploy automatizado e virada de chave planejada sem interromper um único segundo da sua operação.",
-    order: 6,
-  },
-  {
-    id: "etapa-07",
-    year: "07",
-    month: "Sustentação & Suporte 24/7",
-    content:
-      "Observabilidade contínua, telemetria em tempo real, otimização de custos FinOps e SLA corporativo garantido.",
-    order: 7,
-  },
-];
+export const defaultJourneySteps: JourneyItem[] = METHODOLOGY_STEPS;
 
 export interface TimelineProps {
   title?: string;
@@ -433,7 +371,7 @@ export default function Timeline({
                         if (activeIndex < totalSteps - 1) {
                           goToStep(activeIndex + 1);
                         } else {
-                          const nextSection = document.getElementById("projetos");
+                          const nextSection = document.getElementById("portfolio");
                           if (nextSection) {
                             nextSection.scrollIntoView({ behavior: "smooth" });
                           }
@@ -441,7 +379,7 @@ export default function Timeline({
                       }}
                       className="inline-flex items-center gap-2 text-xs sm:text-sm font-medium text-foreground hover:opacity-70 transition-opacity cursor-pointer"
                     >
-                      Próxima etapa
+                      {activeIndex < totalSteps - 1 ? "Próxima etapa" : "Ver portfólio"}
                       <ArrowRight className="size-3.5" />
                     </button>
                   </div>

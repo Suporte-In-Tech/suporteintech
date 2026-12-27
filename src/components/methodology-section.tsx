@@ -2,6 +2,7 @@
 
 import * as React from "react";
 import dynamic from "next/dynamic";
+import { METHODOLOGY_STEPS } from "@/lib/methodology-steps";
 
 const Timeline = dynamic(() => import("@/components/ui/timeline"), {
   ssr: false,
@@ -13,51 +14,6 @@ const Timeline = dynamic(() => import("@/components/ui/timeline"), {
     />
   ),
 });
-
-const methodologySeoSteps = [
-  {
-    step: "01",
-    title: "Diagnóstico & Auditoria",
-    description:
-      "Mapeamento de infraestrutura de TI, análise de gargalos operacionais e definição clara de requisitos para cloud, sistemas web, plataformas digitais e inteligência artificial.",
-  },
-  {
-    step: "02",
-    title: "Arquitetura & Estratégia",
-    description:
-      "Desenho da arquitetura em nuvem escalável, esteiras de automação CI/CD, especificação de microsserviços, modelagem de banco de dados e APIs REST.",
-  },
-  {
-    step: "03",
-    title: "Desenvolvimento & Engenharia",
-    description:
-      "Provisionamento de infraestrutura como código (IaC), desenvolvimento de software, criação de sites performáticos e servidores MCP conectados a IA.",
-  },
-  {
-    step: "04",
-    title: "Design & Experiência (UI/UX)",
-    description:
-      "Prototipagem interativa de alta fidelidade no Figma, aplicação de Design System consistente, testes de usabilidade e interfaces modernas focadas em alta conversão.",
-  },
-  {
-    step: "05",
-    title: "Homologação & Testes QA",
-    description:
-      "Bateria de testes automatizados, simulação de estresse de carga, auditoria de segurança em nuvem, validação de latência e conformidade com a LGPD.",
-  },
-  {
-    step: "06",
-    title: "Go-Live com Zero Downtime",
-    description:
-      "Transição planejada e deploy automatizado para colocar sua plataforma web, sistema corporativo ou infraestrutura em nuvem em produção sem interromper a operação da empresa.",
-  },
-  {
-    step: "07",
-    title: "Sustentação & Suporte 24/7",
-    description:
-      "Telemetria e observabilidade em tempo real, monitoramento proativo contínuo, otimização de custos FinOps e resposta ágil com SLA corporativo garantido.",
-  },
-];
 
 export function MethodologySection() {
   return (
@@ -82,12 +38,12 @@ export function MethodologySection() {
 
         {/* Estrutura semântica SSR para indexação integral das 7 etapas pelos motores de busca */}
         <ol className="sr-only">
-          {methodologySeoSteps.map((item) => (
-            <li key={item.step}>
+          {METHODOLOGY_STEPS.map((item) => (
+            <li key={item.id}>
               <h3>
-                {item.step}. {item.title}
+                {item.year}. {item.month}
               </h3>
-              <p>{item.description}</p>
+              <p>{item.content}</p>
             </li>
           ))}
         </ol>
