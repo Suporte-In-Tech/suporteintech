@@ -92,15 +92,15 @@ export const SEO_KEYWORDS = [
 ];
 
 export const CONTACT_INFO = {
-  phone: "(11) 99252-7640",
-  phoneInternational: "+55-11-99252-7640",
-  whatsappNumber: "5511992527640",
+  phone: "(11) 91700-2455",
+  phoneInternational: "+55-11-91700-2455",
+  whatsappNumber: "5511917002455",
   whatsappUrl:
-    "https://wa.me/5511992527640?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Suporte%20In%20Tech%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento.",
+    "https://wa.me/5511917002455?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Suporte%20In%20Tech%20e%20gostaria%20de%20solicitar%20um%20or%C3%A7amento.",
   whatsappAuditoriaUrl:
-    "https://wa.me/5511992527640?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20uma%20consultoria%20de%20estrutura%C3%A7%C3%A3o%20de%20cloud%20ou%20cria%C3%A7%C3%A3o%20de%20MCPs%20com%20a%20Suporte%20In%20Tech.",
+    "https://wa.me/5511917002455?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20uma%20consultoria%20de%20estrutura%C3%A7%C3%A3o%20de%20cloud%20ou%20cria%C3%A7%C3%A3o%20de%20MCPs%20com%20a%20Suporte%20In%20Tech.",
   whatsappSoftwareUrl:
-    "https://wa.me/5511992527640?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20software%20e%20plataformas%20web%20com%20a%20Suporte%20In%20Tech.",
+    "https://wa.me/5511917002455?text=Ol%C3%A1!%20Gostaria%20de%20solicitar%20um%20or%C3%A7amento%20de%20software%20e%20plataformas%20web%20com%20a%20Suporte%20In%20Tech.",
   email: "joserodriguesfrt@gmail.com",
   instagram: "@suporteintech",
   instagramUrl: "https://www.instagram.com/suporteintech",
