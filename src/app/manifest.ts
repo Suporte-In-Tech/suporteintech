@@ -14,9 +14,14 @@ export default function manifest(): MetadataRoute.Manifest {
     categories: ["business", "technology", "developer", "productivity"],
     icons: [
       {
-        src: "/icon.svg",
-        sizes: "any",
-        type: "image/svg+xml",
+        src: "/icon-48.png",
+        sizes: "48x48",
+        type: "image/png",
+      },
+      {
+        src: "/icon-192.png",
+        sizes: "192x192",
+        type: "image/png",
       },
       {
         src: "/icon-512.png",
@@ -24,9 +29,9 @@ export default function manifest(): MetadataRoute.Manifest {
         type: "image/png",
       },
       {
-        src: "/logo-simplificada-dark.png",
-        sizes: "528x286",
-        type: "image/png",
+        src: "/icon.svg",
+        sizes: "any",
+        type: "image/svg+xml",
       },
     ],
   };
