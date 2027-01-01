@@ -12,15 +12,15 @@ export const METHODOLOGY_STEPS: JourneyItem[] = [
     year: "01",
     month: "Diagnóstico & Auditoria",
     content:
-      "Mapeamento da operação, análise de gargalos técnicos e definição clara de escopo para cloud, software, integrações e automações com IA.",
+      "Levantamento real da operação, mapeamento de gargalos e definição de escopo por escrito antes de abrir o editor ou provisionar um servidor.",
     order: 1,
   },
   {
     id: "etapa-02",
     year: "02",
-    month: "Arquitetura & Experiência",
+    month: "Arquitetura & Interface",
     content:
-      "Desenho da arquitetura em nuvem, modelagem de bancos de dados e APIs, fluxos de agentes e prototipagem de interfaces focadas em clareza e conversão.",
+      "Desenho da infraestrutura em nuvem, modelagem de banco e APIs, fluxo de agentes e protótipo de telas diretas para quem vai usar no dia a dia.",
     order: 2,
   },
   {
@@ -28,7 +28,7 @@ export const METHODOLOGY_STEPS: JourneyItem[] = [
     year: "03",
     month: "Cloud & Engenharia de Software",
     content:
-      "Provisionamento em nuvem com infraestrutura como código (IaC) e CI/CD, desenvolvimento de sites, portais, sistemas web sob medida e APIs escaláveis.",
+      "Provisionamento versionado com infraestrutura como código (IaC) e CI/CD, somado ao desenvolvimento de sites, portais, sistemas internos e APIs.",
     order: 3,
   },
   {
@@ -36,7 +36,7 @@ export const METHODOLOGY_STEPS: JourneyItem[] = [
     year: "04",
     month: "MCPs & Automações com IA",
     content:
-      "Construção de servidores Model Context Protocol (MCP) e orquestração de fluxos inteligentes conectando LLMs a WhatsApp, CRM, ERP, bancos e APIs internas.",
+      "Criação de servidores Model Context Protocol (MCP) e rotinas que conectam LLMs a WhatsApp, CRM, ERP, bancos e sistemas internos com permissão controlada.",
     order: 4,
   },
   {
@@ -44,23 +44,23 @@ export const METHODOLOGY_STEPS: JourneyItem[] = [
     year: "05",
     month: "Homologação, Segurança & QA",
     content:
-      "Bateria de testes automatizados, simulação de carga, sandboxing, controle de permissões, validação de fallback determinístico e conformidade com a LGPD.",
+      "Testes automatizados, simulação de carga, sandboxing, revisão de permissões, checagem de fallback determinístico e adequação à LGPD.",
     order: 5,
   },
   {
     id: "etapa-06",
     year: "06",
-    month: "Go-Live com Zero Downtime",
+    month: "Virada sem Parada",
     content:
-      "Virada planejada e deploy automatizado colocando cloud, sistemas e automações em produção sem interromper um único segundo da operação.",
+      "Publicação em janela planejada, deploy automatizado e plano de retorno pronto — colocando tudo no ar sem derrubar a operação.",
     order: 6,
   },
   {
     id: "etapa-07",
     year: "07",
-    month: "Observabilidade & Sustentação 24/7",
+    month: "Monitoramento & Sustentação",
     content:
-      "Telemetria em tempo real, monitoramento contínuo de fluxos e logs de IA, otimização de custos FinOps e evolução com SLA corporativo garantido.",
+      "Alertas em tempo real, acompanhamento de logs e custos em nuvem (FinOps) e evolução contínua com responsabilidade técnica definida.",
     order: 7,
   },
 ];

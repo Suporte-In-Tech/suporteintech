@@ -28,7 +28,7 @@ export function ProjectsSection() {
             </h2>
           </div>
           <p className="text-muted-foreground text-xs sm:text-sm leading-relaxed max-w-md">
-            Um dos principais desafios técnicos que transformamos em resultados concretos para nossos clientes.
+            Um projeto real em produção: arquitetura, código e operação entregues de ponta a ponta.
           </p>
         </div>
 

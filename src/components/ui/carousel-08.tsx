@@ -1,7 +1,6 @@
 "use client";
 
 import * as React from "react";
-import Image from "next/image";
 import { ArrowUpRight, ArrowLeft, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
@@ -17,11 +16,93 @@ export interface CardItem {
   id: string;
   category: string;
   title: ReactNode;
-  src: string;
-  alt?: string;
+  bgColor: string;
   description?: string;
   explanation: string;
   features?: string[];
+  pattern: "purple" | "crimson" | "indigo" | "emerald";
+}
+
+function CardWireframePattern({ variant }: { variant: CardItem["pattern"] }) {
+  const stroke = "rgba(255, 255, 255, 0.28)";
+  switch (variant) {
+    case "purple":
+      return (
+        <svg
+          viewBox="0 0 360 540"
+          fill="none"
+          aria-hidden="true"
+          className="absolute inset-0 h-full w-full pointer-events-none transition-transform duration-700 group-hover:scale-105"
+          preserveAspectRatio="xMidYMid slice"
+        >
+          <path d="M-20 230 H120" stroke={stroke} strokeWidth="1" />
+          <path d="M-20 230 L90 340" stroke={stroke} strokeWidth="1" />
+          <path d="M40 355 C45 250 185 205 275 260" stroke={stroke} strokeWidth="1" />
+          <circle cx="248" cy="360" r="76" stroke={stroke} strokeWidth="1" />
+          <path d="M132 325 H182 A35 35 0 0 1 147 360 H132 Z" stroke={stroke} strokeWidth="1" />
+          <path d="M-20 415 H172" stroke={stroke} strokeWidth="1" />
+          <circle cx="332" cy="275" r="88" stroke={stroke} strokeWidth="1" />
+          <path d="M312 405 L380 510" stroke={stroke} strokeWidth="1" />
+          <path d="M190 540 L262 435" stroke={stroke} strokeWidth="1" />
+        </svg>
+      );
+    case "crimson":
+      return (
+        <svg
+          viewBox="0 0 360 540"
+          fill="none"
+          aria-hidden="true"
+          className="absolute inset-0 h-full w-full pointer-events-none transition-transform duration-700 group-hover:scale-105"
+          preserveAspectRatio="xMidYMid slice"
+        >
+          <path d="M72 225 L-20 365" stroke={stroke} strokeWidth="1" />
+          <path d="M72 225 L380 225" stroke={stroke} strokeWidth="1" />
+          <path d="M150 330 C180 245 310 240 330 322 C350 415 260 455 195 408 C145 368 130 378 150 330 Z" stroke={stroke} strokeWidth="1" />
+          <path d="M210 225 V270" stroke={stroke} strokeWidth="1" />
+          <path d="M18 375 H148" stroke={stroke} strokeWidth="1" />
+          <path d="M18 375 L-10 495" stroke={stroke} strokeWidth="1" />
+          <path d="M170 392 V540" stroke={stroke} strokeWidth="1" />
+          <path d="M315 398 L380 455" stroke={stroke} strokeWidth="1" />
+          <path d="M0 295 A70 70 0 0 1 12 435" stroke={stroke} strokeWidth="1" />
+        </svg>
+      );
+    case "indigo":
+      return (
+        <svg
+          viewBox="0 0 360 540"
+          fill="none"
+          aria-hidden="true"
+          className="absolute inset-0 h-full w-full pointer-events-none transition-transform duration-700 group-hover:scale-105"
+          preserveAspectRatio="xMidYMid slice"
+        >
+          <circle cx="105" cy="345" r="88" stroke={stroke} strokeWidth="1" />
+          <circle cx="255" cy="395" r="66" stroke={stroke} strokeWidth="1" />
+          <path d="M-10 255 H370" stroke={stroke} strokeWidth="1" />
+          <path d="M195 255 L290 505" stroke={stroke} strokeWidth="1" />
+          <path d="M105 255 V540" stroke={stroke} strokeWidth="1" />
+          <path d="M255 329 C310 290 360 305 380 270" stroke={stroke} strokeWidth="1" />
+          <path d="M0 465 Q130 420 220 540" stroke={stroke} strokeWidth="1" />
+        </svg>
+      );
+    case "emerald":
+      return (
+        <svg
+          viewBox="0 0 360 540"
+          fill="none"
+          aria-hidden="true"
+          className="absolute inset-0 h-full w-full pointer-events-none transition-transform duration-700 group-hover:scale-105"
+          preserveAspectRatio="xMidYMid slice"
+        >
+          <path d="M-20 340 Q100 230 220 340 T420 300" stroke={stroke} strokeWidth="1" />
+          <circle cx="275" cy="295" r="78" stroke={stroke} strokeWidth="1" />
+          <path d="M135 230 V540" stroke={stroke} strokeWidth="1" />
+          <path d="M0 435 H370" stroke={stroke} strokeWidth="1" />
+          <circle cx="85" cy="435" r="54" stroke={stroke} strokeWidth="1" />
+          <path d="M275 373 L360 540" stroke={stroke} strokeWidth="1" />
+          <path d="M20 250 L135 325" stroke={stroke} strokeWidth="1" />
+        </svg>
+      );
+  }
 }
 
 const cards: CardItem[] = [
@@ -35,16 +116,16 @@ const cards: CardItem[] = [
         Cloud Computing
       </>
     ),
-    description: "Ambientes em nuvem escaláveis, migração para cloud, automação serverless e alta resiliência corporativa.",
-    explanation: "Arquitetura e provisionamento em nuvem (AWS, GCP, Cloudflare) com foco em alta disponibilidade, segurança e otimização contínua de custos (FinOps).",
+    description: "Migração para AWS, GCP e Cloudflare, infraestrutura como código e controle real de custos em nuvem.",
+    explanation: "Desenhamos e operamos ambientes em nuvem pensados para aguentar pico de acesso sem estourar a fatura no fim do mês (FinOps).",
     features: [
-      "Arquitetura e migração para cloud",
+      "Arquitetura e migração sem parada",
       "Infraestrutura como Código (IaC) e CI/CD",
-      "Bancos gerenciados e microsserviços",
-      "Otimização FinOps e alta resiliência",
+      "Bancos gerenciados, backups e failover",
+      "Redução e controle contínuo de custos",
     ],
-    src: "/servicos/cloud.webp",
-    alt: "Serviços de Estruturação de Cloud, Arquitetura em Nuvem e Infraestrutura Escalável — Suporte In Tech",
+    bgColor: "bg-[#460073]",
+    pattern: "purple",
   },
   {
     id: "2",
@@ -56,16 +137,16 @@ const cards: CardItem[] = [
         Web & Aplicações
       </>
     ),
-    description: "Criação de sites profissionais, plataformas modernas, interfaces fluidas e sistemas web para o seu negócio.",
-    explanation: "Criação de sites e desenvolvimento de software com tecnologias modernas, alta velocidade, código limpo e arquitetura escalável.",
+    description: "Sites rápidos, portais e sistemas internos feitos sob medida, com código limpo e fácil de evoluir.",
+    explanation: "Projetos web construídos do zero — do site institucional ao sistema operacional interno — sem template pesado e sem depender de remendos.",
     features: [
-      "Sites corporativos, portais e landing pages",
-      "Sistemas web e plataformas corporativas",
-      "Integrações de APIs REST e bancos de dados",
-      "SEO técnico e alta performance",
+      "Sites institucionais, portais e landing pages",
+      "Sistemas internos, painéis e backoffices",
+      "APIs REST e integração com bancos de dados",
+      "SEO técnico e carregamento rápido",
     ],
-    src: "/servicos/software.webp",
-    alt: "Criação de Sites Profissionais, Desenvolvimento de Software e Sistemas Web — Suporte In Tech",
+    bgColor: "bg-[#E0002B]",
+    pattern: "crimson",
   },
   {
     id: "3",
@@ -77,16 +158,16 @@ const cards: CardItem[] = [
         Agentes de IA
       </>
     ),
-    description: "Desenvolvimento de servidores Model Context Protocol (MCP) e integrações para agentes autônomos de IA.",
-    explanation: "Servidores e ferramentas sob o padrão Model Context Protocol (MCP) para conectar LLMs e agentes de IA aos seus dados e sistemas internos.",
+    description: "Servidores MCP próprios para conectar modelos de IA aos bancos, APIs e rotinas da sua empresa.",
+    explanation: "Implementação do padrão Model Context Protocol (MCP) para que agentes de IA consultem e operem sistemas internos com permissão controlada.",
     features: [
       "Servidores MCP customizados",
-      "Conexão de LLMs a bancos e APIs internas",
-      "Ferramentas para agentes autônomos",
-      "Sandboxing e controle de permissões",
+      "Integração segura a bancos e APIs internas",
+      "Ferramentas auditáveis para agentes de IA",
+      "Sandboxing e controle fino de permissões",
     ],
-    src: "/servicos/mcp-ia.webp",
-    alt: "Criação de MCPs, Desenvolvimento de Servidores Model Context Protocol e Integrações de IA — Suporte In Tech",
+    bgColor: "bg-[#0B2D82]",
+    pattern: "indigo",
   },
   {
     id: "4",
@@ -98,16 +179,16 @@ const cards: CardItem[] = [
         com IA
       </>
     ),
-    description: "Fluxos inteligentes que eliminam tarefas repetitivas e integram atendimento, CRM, financeiro e backoffice.",
-    explanation: "Orquestração de processos empresariais com modelos de IA, webhooks e APIs para reduzir trabalho manual, acelerar respostas e operar 24/7 com previsibilidade.",
+    description: "Fluxos entre WhatsApp, CRM, ERP e backoffice que tiram trabalho manual da equipe e rodam 24/7.",
+    explanation: "Conectamos seus sistemas com IA, webhooks e regras determinísticas para acelerar triagem, cadastros e relatórios — com log de cada execução.",
     features: [
-      "Triagem e atendimento automatizado com IA",
+      "Triagem e atendimento assistido por IA",
       "Integração entre WhatsApp, CRM, ERP e planilhas",
-      "Pipelines de documentos, extração e relatórios",
-      "Monitoramento, logs e fallback determinístico",
+      "Leitura de documentos, extração e alertas",
+      "Logs completos e fallback determinístico",
     ],
-    src: "/servicos/automacoes-ia.webp",
-    alt: "Automações com IA, Orquestração de Fluxos e Integrações Corporativas — Suporte In Tech",
+    bgColor: "bg-[#005B52]",
+    pattern: "emerald",
   },
 ];
 
@@ -170,7 +251,7 @@ export function AppleCardCarousel() {
             </h2>
           </div>
           <p className="text-muted-foreground text-sm sm:text-base max-w-md">
-            Clique em qualquer card para conhecer os detalhes e o escopo de cada serviço prestado.
+            Toque em qualquer card para ver o que entregamos na prática em cada frente.
           </p>
         </div>
 
@@ -219,9 +300,12 @@ export function AppleCardCarousel() {
                     <div
                       onPointerDown={handlePointerDown}
                       onClick={(e) => handleCardClick(card.id, e)}
-                      className="group relative w-[280px] h-[480px] sm:w-[325px] sm:h-[510px] lg:w-[360px] lg:h-[540px] border border-border/60 overflow-hidden rounded-3xl cursor-pointer shadow-lg hover:shadow-2xl bg-neutral-950 select-none transition-all duration-300"
+                      className={cn(
+                        "group relative w-[280px] h-[480px] sm:w-[325px] sm:h-[510px] lg:w-[360px] lg:h-[540px] border border-white/10 overflow-hidden rounded-none cursor-pointer shadow-lg hover:shadow-2xl select-none transition-all duration-300",
+                        card.bgColor
+                      )}
                     >
-                      {/* FACE 1: FOTO E VISÃO PRINCIPAL */}
+                      {/* FACE 1: COR SÓLIDA EDITORIAL COM WIREFRAME GEOMÉTRICO */}
                       <div
                         className={cn(
                           "absolute inset-0 flex flex-col justify-between p-5 sm:p-6 lg:p-7 transition-all duration-500 ease-in-out",
@@ -230,26 +314,15 @@ export function AppleCardCarousel() {
                             : "opacity-100 scale-100 pointer-events-auto translate-y-0"
                         )}
                       >
-                        {/* Imagem de Fundo otimizada via next/image */}
-                        <Image
-                          src={card.src}
-                          alt={card.alt || (typeof card.title === "string" ? card.title : card.category)}
-                          fill
-                          loading="lazy"
-                          sizes="(max-width: 640px) 280px, (max-width: 1024px) 320px, 360px"
-                          className="object-cover transition-transform duration-700 group-hover:scale-105"
-                        />
-
-                        {/* Gradiente de contraste */}
-                        <div className="absolute inset-0 bg-gradient-to-t from-black/90 via-black/40 to-black/25 pointer-events-none" />
+                        <CardWireframePattern variant={card.pattern} />
 
                         {/* Título e Breve Descrição */}
                         <div className="relative z-10 flex flex-col gap-2 sm:gap-2.5 text-white">
-                          <h3 className="text-xl sm:text-2xl lg:text-3xl font-bold tracking-tight leading-tight drop-shadow-sm">
+                          <h3 className="text-xl sm:text-2xl lg:text-3xl font-bold tracking-tight leading-tight">
                             {card.title}
                           </h3>
                           {card.description && (
-                            <p className="text-xs sm:text-sm text-neutral-300 font-normal leading-relaxed line-clamp-3 mt-1">
+                            <p className="text-xs sm:text-sm text-white/85 font-normal leading-relaxed line-clamp-3 mt-1">
                               {card.description}
                             </p>
                           )}
@@ -257,13 +330,13 @@ export function AppleCardCarousel() {
 
                         {/* Botão Inferior com indicação de clique */}
                         <div className="relative z-10 flex items-center justify-between pt-4">
-                          <span className="text-xs text-white/80 font-medium tracking-wide">
+                          <span className="text-xs text-white/90 font-medium tracking-wide">
                             Toque para saber mais
                           </span>
                           <Button
                             size="icon"
                             type="button"
-                            className="h-10 w-10 sm:h-11 sm:w-11 rounded-full shadow-md bg-white hover:bg-neutral-100 cursor-pointer flex items-center justify-center transition-transform group-hover:scale-105"
+                            className="h-10 w-10 sm:h-11 sm:w-11 rounded-none shadow-md bg-white hover:bg-neutral-100 cursor-pointer flex items-center justify-center transition-transform group-hover:scale-105"
                             aria-label="Ver explicação do serviço"
                           >
                             <ArrowUpRight className="h-5 w-5 text-neutral-900 transition-transform duration-300 group-hover:rotate-45 will-change-transform" />
@@ -274,7 +347,7 @@ export function AppleCardCarousel() {
                       {/* FACE 2: EXPLICAÇÃO DETALHADA */}
                       <div
                         className={cn(
-                          "absolute inset-0 flex flex-col justify-between p-5 sm:p-6 lg:p-7 bg-[#121212] text-white transition-all duration-500 ease-in-out border border-white/10 rounded-3xl",
+                          "absolute inset-0 flex flex-col justify-between p-5 sm:p-6 lg:p-7 bg-[#121212] text-white transition-all duration-500 ease-in-out border border-white/10 rounded-none",
                           isFlipped
                             ? "opacity-100 scale-100 pointer-events-auto translate-y-0"
                             : "opacity-0 scale-105 pointer-events-none translate-y-3"

@@ -46,14 +46,14 @@ export function HeroSection() {
           {/* Right Column: Accent Bar + Description + CTA na parte inferior direita */}
           <div className="lg:col-span-5 flex flex-col items-start gap-5 lg:pl-8 self-end pb-4 sm:pb-6 lg:pb-8">
             {/* Accent Bar */}
-            <div className="w-12 h-1 rounded-full bg-primary" />
+            <div className="w-10 h-1 bg-yellow-500 dark:bg-yellow-300" />
 
             {/* Description */}
             <p className="text-sm sm:text-base md:text-lg text-muted-foreground leading-relaxed font-normal">
-              A arquitetura em nuvem que sustenta o crescimento, o software sob
-              medida que dá escala ao negócio, servidores MCP conectados aos
-              seus dados e automações com IA operando sem falhas. Da
-              infraestrutura à tela, nós garantimos que nada pare.
+              Nuvem bem estruturada, software feito para durar, servidores MCP
+              ligados aos seus dados e automações com IA rodando em produção. Da
+              infraestrutura à tela, cuidamos da base técnica para a sua
+              operação não parar.
             </p>
 
             {/* CTA */}
@@ -62,7 +62,7 @@ export function HeroSection() {
               className="group inline-flex items-center gap-3 text-sm sm:text-base font-semibold text-foreground hover:text-primary transition-colors cursor-pointer mt-1"
             >
               <span>Nossos serviços</span>
-              <span className="flex items-center justify-center size-7 sm:size-8 rounded-md bg-primary text-primary-foreground group-hover:translate-x-1.5 transition-transform duration-200 shadow-sm">
+              <span className="flex items-center justify-center size-7 sm:size-8 rounded-none bg-primary text-primary-foreground group-hover:translate-x-1.5 transition-transform duration-200 shadow-sm">
                 <ChevronRight className="size-4 stroke-[2.5]" />
               </span>
             </a>
