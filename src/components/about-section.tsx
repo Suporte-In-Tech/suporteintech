@@ -1,8 +1,11 @@
 "use client";
 
 import * as React from "react";
-import { ShieldCheck, Handshake, FileText } from "lucide-react";
+import Image from "next/image";
+import { ArrowDownRight } from "lucide-react";
 import { cn } from "@/lib/utils";
+import logoCompletaDark from "../../public/logo-completa-dark.png";
+import logoCompletaLight from "../../public/logo-completa-light.png";
 
 function Reveal({
   children,
@@ -53,122 +56,108 @@ function Reveal({
 
 const principles = [
   {
-    title: "Diagnóstico antes da solução",
-    text: "Nenhum projeto começa com orçamento pronto. Primeiro entendemos sua operação, mapeamos gargalos, riscos e dependências, e só então propomos uma arquitetura. Isso evita retrabalho, compras desnecessárias e soluções que não conversam entre si.",
+    title: "Diagnóstico antes do orçamento",
+    text: "Mapeamos gargalos e riscos antes de propor escopo ou valor.",
   },
   {
-    title: "Um único responsável técnico",
-    text: "Infraestrutura, servidores, software e presença digital costumam ficar espalhados entre vários fornecedores que não se falam. Centralizamos tudo em uma equipe só, com um ponto de contato que conhece o seu ambiente de ponta a ponta.",
+    title: "Um único ponto de contato",
+    text: "Nuvem, software e automações na mão de uma só equipe.",
   },
   {
-    title: "Documentação como entrega",
-    text: "Cada intervenção gera registro: arquitetura de infraestrutura, inventário de ativos, credenciais sob custódia, procedimentos e histórico de chamados. O conhecimento sobre a sua infraestrutura pertence à sua empresa, não a quem a instalou.",
+    title: "Tudo documentado, nada refém",
+    text: "Arquitetura, acessos e histórico ficam registrados e pertencem à sua empresa.",
   },
   {
-    title: "Continuidade acima de tudo",
-    text: "Mudanças são planejadas em janelas de baixo impacto, com plano de retorno definido antes de qualquer alteração. O objetivo é simples: evoluir a tecnologia da sua empresa sem que a operação pare.",
-  },
-];
-
-const commitments = [
-  {
-    icon: ShieldCheck,
-    title: "Segurança e LGPD",
-    text: "Boas práticas de proteção de dados aplicadas desde o projeto: controle de acesso, backups verificados e proteção de infraestrutura.",
-  },
-  {
-    icon: Handshake,
-    title: "Relação de longo prazo",
-    text: "Atuamos como extensão do seu time, acompanhando o crescimento da empresa e antecipando necessidades de infraestrutura.",
-  },
-  {
-    icon: FileText,
-    title: "Transparência total",
-    text: "Escopo, prazos e custos definidos por escrito. Relatórios claros, em linguagem de negócio, sobre o que foi feito e por quê.",
+    title: "Mudança sem parar a operação",
+    text: "Atualizações em janela planejada, com plano de retorno testado antes.",
   },
 ];
 
 export function AboutSection() {
   return (
-    <section id="sobre" className="w-full py-20 sm:py-28 bg-background border-y border-border/60">
+    <section id="sobre" className="w-full py-16 sm:py-24 bg-background border-t border-border/60">
       <div className="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-        {/* Manifesto */}
-        <Reveal className="max-w-5xl">
-          <span className="text-xs sm:text-sm font-semibold tracking-wider uppercase text-primary mb-6 block">
-            Quem Somos
-          </span>
-          <p className="text-2xl sm:text-3xl lg:text-[2.6rem] font-semibold tracking-tight leading-[1.25] text-foreground">
-            A Suporte In Tech nasceu para resolver um problema comum:{" "}
-            <span className="text-yellow-500 dark:text-yellow-300">
-              empresas que dependem de tecnologia, mas não têm com quem contar quando ela falha.
-            </span>{" "}
-            Unimos infraestrutura, software e estratégia digital em uma só equipe, responsável da infraestrutura à
-            experiência do seu cliente.
-          </p>
+        {/* Bloco 1: Quem Somos no topo à esquerda + bloco do manifesto centralizado na página com texto alinhado à esquerda */}
+        <Reveal className="pb-12 sm:pb-16 border-b border-border/70">
+          <div className="mb-8 sm:mb-10">
+            <span className="text-xs sm:text-sm font-semibold tracking-wider uppercase text-primary block">
+              Quem Somos
+            </span>
+            <div className="mt-3 h-0.5 w-10 bg-yellow-500 dark:bg-yellow-300" />
+          </div>
+
+          <div className="max-w-4xl mx-auto">
+            <p className="text-2xl sm:text-3xl lg:text-[2.15rem] font-medium tracking-[-0.02em] leading-[1.35] text-foreground text-left">
+              A{" "}
+              <Image
+                src={logoCompletaLight}
+                alt="Suporte In Tech"
+                className="inline-block h-[1.18em] w-auto align-[-0.18em] mx-1 dark:hidden"
+              />
+              <Image
+                src={logoCompletaDark}
+                alt="Suporte In Tech"
+                className="hidden h-[1.18em] w-auto align-[-0.18em] mx-1 dark:inline-block"
+              />{" "}
+              nasceu para resolver um problema comum:{" "}
+              <span className="text-yellow-500 dark:text-yellow-300 font-semibold">
+                empresas que dependem de tecnologia, mas não têm com quem contar quando ela falha.
+              </span>
+            </p>
+          </div>
         </Reveal>
 
-        <div className="mt-16 sm:mt-24 grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-16">
-          {/* Coluna esquerda fixa */}
-          <Reveal className="lg:col-span-5">
-            <div className="lg:sticky lg:top-28">
-              <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-foreground">
-                Parceiro técnico,
-                <br />
-                não apenas fornecedor.
+        {/* Bloco 2: Posicionamento + 4 pilares em grade arquitetônica reta (mesma linguagem dos cards de serviços) */}
+        <div className="pt-12 sm:pt-14">
+          <Reveal className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10 sm:mb-12">
+            <div>
+              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight leading-[1.15] text-foreground">
+                Parceiro técnico, não só fornecedor.
               </h2>
-              <div className="mt-6 h-1 w-12 rounded-full bg-primary" />
-              <div className="mt-6 space-y-4 text-sm sm:text-base leading-relaxed text-muted-foreground">
-                <p>
-                  Tecnologia deixou de ser um departamento de apoio: hoje ela é o que mantém vendas, atendimento e
-                  logística funcionando. Uma infraestrutura instável ou um sistema fora do ar não é um incômodo técnico: é
-                  faturamento perdido.
-                </p>
-                <p>
-                  Por isso trabalhamos com uma visão integrada. Quem projeta sua infraestrutura entende as aplicações que rodam
-                  sobre ela; quem desenvolve seu sistema conhece a infraestrutura que o sustenta. O resultado são
-                  decisões mais coerentes, menos falhas entre fornecedores e respostas mais rápidas quando algo
-                  precisa de atenção.
-                </p>
-              </div>
+              <p className="mt-3 text-sm sm:text-base leading-relaxed text-muted-foreground max-w-2xl">
+                <span className="text-foreground font-medium">
+                  Infraestrutura e software na mesma mão.
+                </span>{" "}
+                Quem desenha a nuvem entende o código que roda nela — sem jogo de empurra entre fornecedores.
+              </p>
             </div>
+
+            <a
+              href="#servicos"
+              className="group shrink-0 inline-flex items-center gap-2.5 text-sm font-semibold text-foreground hover:text-yellow-500 dark:hover:text-yellow-300 transition-colors"
+            >
+              <span>Ver o que fazemos na prática</span>
+              <span className="flex items-center justify-center size-7 bg-foreground text-background group-hover:bg-yellow-500 dark:group-hover:bg-yellow-300 group-hover:text-neutral-950 transition-colors rounded-none">
+                <ArrowDownRight className="size-4 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:translate-y-0.5" />
+              </span>
+            </a>
           </Reveal>
 
-          {/* Princípios */}
-          <div className="lg:col-span-7">
-            <span className="text-xs font-semibold uppercase tracking-[0.2em] text-muted-foreground">
-              Nossos princípios
-            </span>
-            <ol className="mt-6 divide-y divide-border/70 border-t border-border/70">
-              {principles.map((p, i) => (
-                <li key={p.title} className="py-8">
-                  <Reveal delay={i * 50} className="group grid grid-cols-[3rem_1fr] sm:grid-cols-[4.5rem_1fr] gap-2">
-                    <span className="font-mono text-sm text-muted-foreground/70 pt-1 transition-colors group-hover:text-foreground">
-                      {String(i + 1).padStart(2, "0")}
-                    </span>
-                    <div>
-                      <h3 className="text-lg sm:text-xl font-semibold tracking-tight text-foreground">{p.title}</h3>
-                      <p className="mt-3 text-sm sm:text-[15px] leading-relaxed text-muted-foreground">{p.text}</p>
-                    </div>
-                  </Reveal>
-                </li>
-              ))}
-            </ol>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 border border-border/70 divide-y sm:divide-y-0 lg:divide-x divide-border/70">
+            {principles.map((p, i) => (
+              <Reveal
+                key={p.title}
+                delay={i * 60}
+                className={cn(
+                  "group relative p-6 sm:p-7 transition-colors duration-300 hover:bg-foreground/[0.025]",
+                  i === 1 && "sm:border-l lg:border-l-0 border-border/70",
+                  i >= 2 && "sm:border-t lg:border-t-0 border-border/70",
+                  i === 3 && "sm:border-l lg:border-l-0 border-border/70"
+                )}
+              >
+                <span className="absolute top-0 left-0 h-0.5 w-0 bg-foreground transition-all duration-300 group-hover:w-full" />
+                <span className="font-mono text-xs text-muted-foreground/70 transition-colors group-hover:text-foreground block mb-5">
+                  {String(i + 1).padStart(2, "0")}
+                </span>
+                <h3 className="text-base font-semibold tracking-tight leading-snug text-foreground">
+                  {p.title}
+                </h3>
+                <p className="mt-2.5 text-sm leading-relaxed text-muted-foreground">
+                  {p.text}
+                </p>
+              </Reveal>
+            ))}
           </div>
-        </div>
-
-        {/* Compromissos */}
-        <div className="mt-16 sm:mt-24 grid grid-cols-1 md:grid-cols-3 gap-10 md:gap-0 md:divide-x divide-border/70 border-t border-border/70 pt-12">
-          {commitments.map(({ icon: Icon, title, text }, i) => (
-            <Reveal
-              key={title}
-              delay={i * 80}
-              className="md:px-8 first:md:pl-0 last:md:pr-0"
-            >
-              <Icon className="size-5 text-foreground" strokeWidth={1.75} />
-              <h3 className="mt-4 text-base font-semibold text-foreground">{title}</h3>
-              <p className="mt-2 text-sm leading-relaxed text-muted-foreground">{text}</p>
-            </Reveal>
-          ))}
         </div>
       </div>
     </section>

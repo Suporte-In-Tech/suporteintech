@@ -31,7 +31,7 @@ export function MethodologySection() {
               </h2>
             </div>
             <p className="text-muted-foreground text-xs sm:text-sm leading-relaxed max-w-md">
-              Nossa esteira técnica combina rigor de engenharia com agilidade corporativa. Acompanhe o passo a passo da jornada que garante entregas com zero downtime e máxima estabilidade.
+              Do levantamento inicial à sustentação em produção: veja as sete etapas que usamos para entregar sem improviso e sem tirar a sua operação do ar.
             </p>
           </div>
         </div>
