@@ -52,7 +52,7 @@ export const METHODOLOGY_STEPS: JourneyItem[] = [
     year: "06",
     month: "Virada sem Parada",
     content:
-      "Publicação em janela planejada, deploy automatizado e plano de retorno pronto — colocando tudo no ar sem derrubar a operação.",
+      "Publicação em janela planejada, deploy automatizado e plano de retorno pronto, colocando tudo no ar sem derrubar a operação.",
     order: 6,
   },
   {

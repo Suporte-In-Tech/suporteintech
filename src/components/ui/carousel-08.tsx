@@ -138,7 +138,7 @@ const cards: CardItem[] = [
       </>
     ),
     description: "Sites rápidos, portais e sistemas internos feitos sob medida, com código limpo e fácil de evoluir.",
-    explanation: "Projetos web construídos do zero — do site institucional ao sistema operacional interno — sem template pesado e sem depender de remendos.",
+    explanation: "Projetos web construídos do zero, do site institucional ao sistema operacional interno, sem template pesado e sem depender de remendos.",
     features: [
       "Sites institucionais, portais e landing pages",
       "Sistemas internos, painéis e backoffices",
@@ -180,7 +180,7 @@ const cards: CardItem[] = [
       </>
     ),
     description: "Fluxos entre WhatsApp, CRM, ERP e backoffice que tiram trabalho manual da equipe e rodam 24/7.",
-    explanation: "Conectamos seus sistemas com IA, webhooks e regras determinísticas para acelerar triagem, cadastros e relatórios — com log de cada execução.",
+    explanation: "Conectamos seus sistemas com IA, webhooks e regras determinísticas para acelerar triagem, cadastros e relatórios, com log de cada execução.",
     features: [
       "Triagem e atendimento assistido por IA",
       "Integração entre WhatsApp, CRM, ERP e planilhas",
