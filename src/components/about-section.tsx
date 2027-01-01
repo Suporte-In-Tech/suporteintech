@@ -118,7 +118,7 @@ export function AboutSection() {
                 <span className="text-foreground font-medium">
                   Infraestrutura e software na mesma mão.
                 </span>{" "}
-                Quem desenha a nuvem entende o código que roda nela — sem jogo de empurra entre fornecedores.
+                Quem desenha a nuvem entende o código que roda nela, sem jogo de empurra entre fornecedores.
               </p>
             </div>
 

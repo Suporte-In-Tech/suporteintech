@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import Link from "next/link";
-import { Cookie, ShieldCheck, X } from "lucide-react";
+import { Cookie, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 export const COOKIE_CONSENT_STORAGE_KEY = "sit_cookie_consent";
@@ -46,72 +46,69 @@ export function CookieBanner() {
   return (
     <aside
       aria-label="Consentimento de Cookies e Privacidade"
-      className="fixed bottom-4 left-4 right-4 sm:right-auto sm:max-w-md z-50 animate-in fade-in slide-in-from-bottom-5 duration-500"
+      className="fixed bottom-4 left-4 right-4 sm:right-auto sm:max-w-[400px] z-50 animate-in fade-in slide-in-from-bottom-5 duration-500"
     >
-      <div className="relative rounded-2xl border border-border/80 bg-background/95 dark:bg-neutral-900/95 backdrop-blur-xl p-5 sm:p-6 shadow-2xl shadow-black/20 text-foreground">
+      <div className="relative rounded-none border border-border/80 bg-background/95 dark:bg-[#0d0d0d]/95 backdrop-blur-xl p-5 sm:p-6 shadow-2xl shadow-black/40 text-foreground">
         {/* Botão de Fechar Rápido (Assume essenciais) */}
         <button
           onClick={() => handleConsent("essential")}
           aria-label="Fechar aviso de cookies e manter apenas essenciais"
-          className="absolute top-4 right-4 rounded-md p-1 text-muted-foreground hover:text-foreground hover:bg-muted transition-colors"
+          className="absolute top-4 right-4 rounded-none p-1.5 text-muted-foreground hover:text-foreground hover:bg-foreground/5 transition-colors cursor-pointer"
         >
           <X className="size-4" />
         </button>
 
         {/* Cabeçalho */}
-        <div className="flex items-center gap-3 mb-3 pr-6">
-          <div className="flex items-center justify-center size-9 rounded-xl bg-primary/10 text-primary border border-primary/20 shrink-0">
-            <Cookie className="size-4" />
-          </div>
-          <div>
-            <h3 className="text-sm font-semibold text-foreground tracking-tight flex items-center gap-1.5">
+        <div className="pr-8 mb-3.5">
+          <div className="flex items-center gap-2">
+            <Cookie className="size-4 text-foreground shrink-0" strokeWidth={1.75} />
+            <h3 className="text-sm font-semibold text-foreground tracking-tight">
               Privacidade & Cookies
-              <ShieldCheck className="size-3.5 text-primary" />
             </h3>
-            <span className="text-[11px] text-muted-foreground font-mono">
-              Em conformidade com a LGPD
-            </span>
           </div>
+          <span className="mt-1.5 block font-mono text-[10px] uppercase tracking-[0.16em] text-muted-foreground">
+            Em conformidade com a LGPD
+          </span>
         </div>
 
         {/* Descrição */}
         <p className="text-xs text-muted-foreground leading-relaxed mb-4">
-          Utilizamos cookies essenciais para garantir a estabilidade e segurança do nosso site, além de tecnologias analíticas anônimas para compreender como nossos serviços são acessados. Você pode aceitar todos ou optar apenas pelos essenciais.
+          Usamos cookies essenciais para manter o site seguro e estável, além de métricas anônimas para entender o acesso aos nossos serviços.
         </p>
 
         {/* Links Legais */}
-        <div className="flex items-center gap-3 text-[11px] text-muted-foreground mb-4 pb-4 border-b border-border/60">
+        <div className="flex items-center gap-3 text-[11px] text-muted-foreground mb-4 pb-4 border-b border-border/70">
           <Link
             href="/politica-de-privacidade"
-            className="hover:text-primary transition-colors underline underline-offset-2"
+            className="hover:text-foreground transition-colors underline underline-offset-4"
           >
             Política de Privacidade
           </Link>
-          <span>•</span>
+          <span className="text-border">•</span>
           <Link
             href="/termos-de-uso"
-            className="hover:text-primary transition-colors underline underline-offset-2"
+            className="hover:text-foreground transition-colors underline underline-offset-4"
           >
             Termos de Uso
           </Link>
         </div>
 
         {/* Ações */}
-        <div className="flex flex-col sm:flex-row items-center gap-2">
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
           <Button
             size="sm"
             onClick={() => handleConsent("all")}
-            className="w-full sm:flex-1 text-xs font-medium cursor-pointer shadow-sm"
+            className="w-full h-9 rounded-none text-xs font-semibold cursor-pointer shadow-none"
           >
-            Aceitar Todos
+            Aceitar todos
           </Button>
           <Button
             size="sm"
             variant="outline"
             onClick={() => handleConsent("essential")}
-            className="w-full sm:flex-1 text-xs font-medium cursor-pointer"
+            className="w-full h-9 rounded-none border-border/80 bg-transparent hover:bg-foreground/5 text-xs font-semibold cursor-pointer"
           >
-            Apenas Essenciais
+            Apenas essenciais
           </Button>
         </div>
       </div>
